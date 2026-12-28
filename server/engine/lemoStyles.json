@@ -1,0 +1,3665 @@
+[
+ {
+  "id": "lemo-caption-news",
+  "lemoSlug": "caption-news",
+  "num": "01",
+  "name": "Caption News",
+  "nameCn": "字幕新闻",
+  "category": "Edit & Documentary",
+  "engine": "canvas",
+  "mode": "type",
+  "variant": "caption",
+  "description": "Caption News — a Edit & Documentary look rendered in real time, built for social news, report explainers, data shorts.",
+  "uses": [
+   "Social news",
+   "Report explainers",
+   "Data shorts"
+  ],
+  "film": "The Bee Ledger",
+  "filmLine": "America lost 1.3 million bee colonies, yet the count rose 6 %: a news short that works with the sound off.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#191613",
+    "#4a3d35",
+    "#9b8967"
+   ],
+   "accent": "#9b8967",
+   "glow": "#b0a29c",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Caption News visual style (Edit & Documentary) — Caption News — a Edit & Documentary look rendered in real time, built for social news, report explainers, data shorts. Visual direction inspired by the short film “The Bee Ledger”: America lost 1.3 million bee colonies, yet the count rose 6 %: a news short that works with the sound off. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-newsreel",
+  "lemoSlug": "newsreel",
+  "num": "02",
+  "name": "1920s Newsreel",
+  "nameCn": "1920s 新闻影片",
+  "category": "Edit & Documentary",
+  "engine": "canvas",
+  "mode": "print",
+  "variant": "newsreel",
+  "description": "1920s Newsreel — a Edit & Documentary look rendered in real time, built for history stories, fads & eras, anniversaries.",
+  "uses": [
+   "History stories",
+   "Fads & eras",
+   "Anniversaries"
+  ],
+  "film": "Knock-Knee Alert",
+  "filmLine": "1926: the papers say the Charleston will ruin America's knees; at Ford's own picnic the kids dance it anyway.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#010101",
+    "#656158",
+    "#bab4a6"
+   ],
+   "accent": "#f6c453",
+   "glow": "#bab4a6",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "1920s Newsreel visual style (Edit & Documentary) — 1920s Newsreel — a Edit & Documentary look rendered in real time, built for history stories, fads & eras, anniversaries. Visual direction inspired by the short film “Knock-Knee Alert”: 1926: the papers say the Charleston will ruin America's knees; at Ford's own picnic the kids dance it anyway. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-countdown",
+  "lemoSlug": "countdown",
+  "num": "03",
+  "name": "Live Countdown Split-screen",
+  "nameCn": "实时倒计时分屏",
+  "category": "Edit & Documentary",
+  "engine": "canvas",
+  "mode": "type",
+  "variant": "countdown",
+  "description": "Live Countdown Split-screen — a Edit & Documentary look rendered in real time, built for launches, countdowns, live events.",
+  "uses": [
+   "Launches",
+   "Countdowns",
+   "Live events"
+  ],
+  "film": "Counting Itself Down",
+  "filmLine": "The last minute of the Artemis II launch, uncut: one cell opens to nine, and they merge into one at ignition.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#070a0f",
+    "#484e50",
+    "#81837e"
+   ],
+   "accent": "#f6c453",
+   "glow": "#81837e",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Live Countdown Split-screen visual style (Edit & Documentary) — Live Countdown Split-screen — a Edit & Documentary look rendered in real time, built for launches, countdowns, live events. Visual direction inspired by the short film “Counting Itself Down”: The last minute of the Artemis II launch, uncut: one cell opens to nine, and they merge into one at ignition. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-city-symphony",
+  "lemoSlug": "city-symphony",
+  "num": "04",
+  "name": "City Symphony",
+  "nameCn": "城市交响曲",
+  "category": "Edit & Documentary",
+  "engine": "canvas",
+  "mode": "motion",
+  "variant": "city",
+  "description": "City Symphony — a Edit & Documentary look rendered in real time, built for city films, music montages, openers.",
+  "uses": [
+   "City films",
+   "Music montages",
+   "Openers"
+  ],
+  "film": "One Day in New York",
+  "filmLine": "One day in New York in time-lapse: rivers of light, a grid on the sixteenths, 1899 beside today.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#131012",
+    "#6a7178",
+    "#cacccc"
+   ],
+   "accent": "#f6c453",
+   "glow": "#cacccc",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "City Symphony visual style (Edit & Documentary) — City Symphony — a Edit & Documentary look rendered in real time, built for city films, music montages, openers. Visual direction inspired by the short film “One Day in New York”: One day in New York in time-lapse: rivers of light, a grid on the sixteenths, 1899 beside today. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-visual-investigation",
+  "lemoSlug": "visual-investigation",
+  "num": "05",
+  "name": "Visual Investigation",
+  "nameCn": "视觉调查",
+  "category": "Edit & Documentary",
+  "engine": "canvas",
+  "mode": "doc",
+  "variant": "investigation",
+  "description": "Visual Investigation — a Edit & Documentary look rendered in real time, built for reconstructions, fact-checks, incident reports.",
+  "uses": [
+   "Reconstructions",
+   "Fact-checks",
+   "Incident reports"
+  ],
+  "film": "The Hindenburg: Four Minutes, 32 Seconds",
+  "filmLine": "Newsreel, photos, testimony and the 1937 inquiry on one clock: five sources point to the same spot.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#090a0c",
+    "#0e0e10",
+    "#b2b2b2"
+   ],
+   "accent": "#f6c453",
+   "glow": "#b2b2b2",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Visual Investigation visual style (Edit & Documentary) — Visual Investigation — a Edit & Documentary look rendered in real time, built for reconstructions, fact-checks, incident reports. Visual direction inspired by the short film “The Hindenburg: Four Minutes, 32 Seconds”: Newsreel, photos, testimony and the 1937 inquiry on one clock: five sources point to the same spot. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-kino-montage",
+  "lemoSlug": "kino-montage",
+  "num": "06",
+  "name": "Constructivist Montage",
+  "nameCn": "构成主义蒙太奇",
+  "category": "Edit & Documentary",
+  "engine": "canvas",
+  "mode": "print",
+  "variant": "montage",
+  "description": "Constructivist Montage — a Edit & Documentary look rendered in real time, built for industry histories, milestones, collective effort.",
+  "uses": [
+   "Industry histories",
+   "Milestones",
+   "Collective effort"
+  ],
+  "film": "410 Days",
+  "filmLine": "The Empire State's 1931 brochure credits its builders; the site film and Hine's photos answer: 2,500 a day.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#423c35",
+    "#dcd1bc",
+    "#ebe1ca"
+   ],
+   "accent": "#a74b3e",
+   "glow": "#d0a592",
+   "ink": "#12151f",
+   "paper": "#ebe1ca"
+  },
+  "promptFragment": "Constructivist Montage visual style (Edit & Documentary) — Constructivist Montage — a Edit & Documentary look rendered in real time, built for industry histories, milestones, collective effort. Visual direction inspired by the short film “410 Days”: The Empire State's 1931 brochure credits its builders; the site film and Hine's photos answer: 2,500 a day. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-telestrator",
+  "lemoSlug": "telestrator",
+  "num": "07",
+  "name": "Sports Telestrator",
+  "nameCn": "体育战术板",
+  "category": "Edit & Documentary",
+  "engine": "canvas",
+  "mode": "blueprint",
+  "variant": "telestrator",
+  "description": "Sports Telestrator — a Edit & Documentary look rendered in real time, built for sports analysis, match recaps, coaching.",
+  "uses": [
+   "Sports analysis",
+   "Match recaps",
+   "Coaching"
+  ],
+  "film": "Freeze Frame",
+  "filmLine": "Down 3–0 at half-time, Fenerbahçe scored three in 12 minutes: freeze, draw, split screen, shot map.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#121314",
+    "#37441f",
+    "#767c41"
+   ],
+   "accent": "#767c41",
+   "glow": "#9ba28f",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Sports Telestrator visual style (Edit & Documentary) — Sports Telestrator — a Edit & Documentary look rendered in real time, built for sports analysis, match recaps, coaching. Visual direction inspired by the short film “Freeze Frame”: Down 3–0 at half-time, Fenerbahçe scored three in 12 minutes: freeze, draw, split screen, shot map. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-news-package",
+  "lemoSlug": "news-package",
+  "num": "08",
+  "name": "Broadcast News Package",
+  "nameCn": "电视新闻包装",
+  "category": "Edit & Documentary",
+  "engine": "canvas",
+  "mode": "type",
+  "variant": "news",
+  "description": "Broadcast News Package — a Edit & Documentary look rendered in real time, built for news round-ups, bulletins, market updates.",
+  "uses": [
+   "News round-ups",
+   "Bulletins",
+   "Market updates"
+  ],
+  "film": "The Week in AI",
+  "filmLine": "Four AI stories from one week in a full on-air package: rundown, headline strap, price board, spec card.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#131417",
+    "#232318",
+    "#948a57"
+   ],
+   "accent": "#948a57",
+   "glow": "#9d9c94",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Broadcast News Package visual style (Edit & Documentary) — Broadcast News Package — a Edit & Documentary look rendered in real time, built for news round-ups, bulletins, market updates. Visual direction inspired by the short film “The Week in AI”: Four AI stories from one week in a full on-air package: rundown, headline strap, price board, spec card. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-crayon-book",
+  "lemoSlug": "crayon-book",
+  "num": "09",
+  "name": "Crayon Picture Book",
+  "nameCn": "蜡笔儿童绘本",
+  "category": "Painting & Illustration",
+  "engine": "canvas",
+  "mode": "ink",
+  "variant": "crayon",
+  "description": "Crayon Picture Book — a Painting & Illustration look rendered in real time, built for picture books, bedtime stories, kids' learning.",
+  "uses": [
+   "Picture books",
+   "Bedtime stories",
+   "Kids' learning"
+  ],
+  "film": "The Moon Can't Sleep",
+  "filmLine": "The moon can't sleep, so a little girl climbs onto the roof to sing it a lullaby.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#2d3257",
+    "#44496e",
+    "#ab8d54"
+   ],
+   "accent": "#ab8d54",
+   "glow": "#a2a4b6",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Crayon Picture Book visual style (Painting & Illustration) — Crayon Picture Book — a Painting & Illustration look rendered in real time, built for picture books, bedtime stories, kids' learning. Visual direction inspired by the short film “The Moon Can't Sleep”: The moon can't sleep, so a little girl climbs onto the roof to sing it a lullaby. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-watercolor",
+  "lemoSlug": "watercolor",
+  "num": "10",
+  "name": "Watercolor Brush",
+  "nameCn": "水彩笔刷",
+  "category": "Painting & Illustration",
+  "engine": "canvas",
+  "mode": "ink",
+  "variant": "watercolor",
+  "description": "Watercolor Brush — a Painting & Illustration look rendered in real time, built for nature documentary, travel, science explainers.",
+  "uses": [
+   "Nature documentary",
+   "Travel",
+   "Science explainers"
+  ],
+  "film": "Follow the Rain",
+  "filmLine": "Follow the rain from Australia's red desert heart to its green coast in one unbroken painted walk.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#54755a",
+    "#b0baa3",
+    "#eae3d5"
+   ],
+   "accent": "#b45309",
+   "glow": "#d4a983",
+   "ink": "#12151f",
+   "paper": "#eae3d5"
+  },
+  "promptFragment": "Watercolor Brush visual style (Painting & Illustration) — Watercolor Brush — a Painting & Illustration look rendered in real time, built for nature documentary, travel, science explainers. Visual direction inspired by the short film “Follow the Rain”: Follow the rain from Australia's red desert heart to its green coast in one unbroken painted walk. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-impasto",
+  "lemoSlug": "impasto",
+  "num": "11",
+  "name": "Impasto Oil Painting",
+  "nameCn": "油画厚涂",
+  "category": "Painting & Illustration",
+  "engine": "canvas",
+  "mode": "ink",
+  "variant": "impasto",
+  "description": "Impasto Oil Painting — a Painting & Illustration look rendered in real time, built for music videos, art & culture, emotional ads.",
+  "uses": [
+   "Music videos",
+   "Art & culture",
+   "Emotional ads"
+  ],
+  "film": "The Colour of Rain",
+  "filmLine": "In a grey, rainy square one red umbrella opens, and a waltz paints the whole plaza in colour.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#312a37",
+    "#797485",
+    "#dbaf82"
+   ],
+   "accent": "#dbaf82",
+   "glow": "#a67e6c",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Impasto Oil Painting visual style (Painting & Illustration) — Impasto Oil Painting — a Painting & Illustration look rendered in real time, built for music videos, art & culture, emotional ads. Visual direction inspired by the short film “The Colour of Rain”: In a grey, rainy square one red umbrella opens, and a waltz paints the whole plaza in colour. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-urban-sketch",
+  "lemoSlug": "urban-sketch",
+  "num": "12",
+  "name": "Urban Sketch · Pen & Wash",
+  "nameCn": "钢笔淡彩",
+  "category": "Painting & Illustration",
+  "engine": "canvas",
+  "mode": "sketch",
+  "variant": "wash",
+  "description": "Urban Sketch · Pen & Wash — a Painting & Illustration look rendered in real time, built for city & travel, architecture, lifestyle brands.",
+  "uses": [
+   "City & travel",
+   "Architecture",
+   "Lifestyle brands"
+  ],
+  "film": "Where the Wind Went",
+  "filmLine": "A park that is only a pen sketch; wherever the wind carries her straw hat, colour follows.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#848959",
+    "#bdbf99",
+    "#f1ead8"
+   ],
+   "accent": "#b9b587",
+   "glow": "#dbd5b8",
+   "ink": "#12151f",
+   "paper": "#f1ead8"
+  },
+  "promptFragment": "Urban Sketch · Pen & Wash visual style (Painting & Illustration) — Urban Sketch · Pen & Wash — a Painting & Illustration look rendered in real time, built for city & travel, architecture, lifestyle brands. Visual direction inspired by the short film “Where the Wind Went”: A park that is only a pen sketch; wherever the wind carries her straw hat, colour follows. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-colored-pencil",
+  "lemoSlug": "colored-pencil",
+  "num": "13",
+  "name": "Colored-Pencil Science Illustration",
+  "nameCn": "彩铅科普插画",
+  "category": "Painting & Illustration",
+  "engine": "canvas",
+  "mode": "sketch",
+  "variant": "colored",
+  "description": "Colored-Pencil Science Illustration — a Painting & Illustration look rendered in real time, built for natural-science cutaways, picture-book explainers, hidden structures and processes.",
+  "uses": [
+   "Natural-science cutaways",
+   "Picture-book explainers",
+   "Hidden structures and processes"
+  ],
+  "film": "The Other Half",
+  "filmLine": "Do trees feed each other? A pencil drawing sinks below the grass, follows one grain of sugar along a fungal thread to the next tree, and pulls back over a whole wood joined underground.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#6d734e",
+    "#b0b18c",
+    "#e8eae5"
+   ],
+   "accent": "#b09980",
+   "glow": "#d2cabd",
+   "ink": "#12151f",
+   "paper": "#e8eae5"
+  },
+  "promptFragment": "Colored-Pencil Science Illustration visual style (Painting & Illustration) — Colored-Pencil Science Illustration — a Painting & Illustration look rendered in real time, built for natural-science cutaways, picture-book explainers, hidden structures and processes. Visual direction inspired by the short film “The Other Half”: Do trees feed each other? A pencil drawing sinks below the grass, follows one grain of sugar along a fungal thread to the next tree, and pulls back over a whole wood joined underground. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-one-line",
+  "lemoSlug": "one-line",
+  "num": "14",
+  "name": "One-line Drawing",
+  "nameCn": "一笔画",
+  "category": "Sketch & Board",
+  "engine": "canvas",
+  "mode": "board",
+  "variant": "oneline",
+  "description": "One-line Drawing — a Sketch & Board look rendered in real time, built for brand stories, life milestones, minimal ads.",
+  "uses": [
+   "Brand stories",
+   "Life milestones",
+   "Minimal ads"
+  ],
+  "film": "The Line That Never Lifted",
+  "filmLine": "One unbroken line draws a whole life, then the pen passes to a child.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#d5cfc4",
+    "#ece7db",
+    "#f3efe4"
+   ],
+   "accent": "#b45309",
+   "glow": "#d9af8a",
+   "ink": "#12151f",
+   "paper": "#f3efe4"
+  },
+  "promptFragment": "One-line Drawing visual style (Sketch & Board) — One-line Drawing — a Sketch & Board look rendered in real time, built for brand stories, life milestones, minimal ads. Visual direction inspired by the short film “The Line That Never Lifted”: One unbroken line draws a whole life, then the pen passes to a child. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-whiteboard",
+  "lemoSlug": "whiteboard",
+  "num": "15",
+  "name": "Whiteboard Explainer",
+  "nameCn": "白板讲解",
+  "category": "Sketch & Board",
+  "engine": "canvas",
+  "mode": "whiteboard",
+  "variant": null,
+  "description": "Whiteboard Explainer — a Sketch & Board look rendered in real time, built for explainers, online courses, science.",
+  "uses": [
+   "Explainers",
+   "Online courses",
+   "Science"
+  ],
+  "film": "Einstein in Your Pocket",
+  "filmLine": "How your phone knows where you are: GPS, atomic clocks, and the 38 microseconds relativity adds every day.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#c1bdba",
+    "#f7f8f3",
+    "#fbfbf9"
+   ],
+   "accent": "#b45309",
+   "glow": "#dcb695",
+   "ink": "#12151f",
+   "paper": "#fbfbf9"
+  },
+  "promptFragment": "Whiteboard Explainer visual style (Sketch & Board) — Whiteboard Explainer — a Sketch & Board look rendered in real time, built for explainers, online courses, science. Visual direction inspired by the short film “Einstein in Your Pocket”: How your phone knows where you are: GPS, atomic clocks, and the 38 microseconds relativity adds every day. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-chalkboard",
+  "lemoSlug": "chalkboard",
+  "num": "16",
+  "name": "Chalkboard",
+  "nameCn": "黑板粉笔",
+  "category": "Sketch & Board",
+  "engine": "canvas",
+  "mode": "board",
+  "variant": "chalk",
+  "description": "Chalkboard — a Sketch & Board look rendered in real time, built for word origins, myth-busting, lessons.",
+  "uses": [
+   "Word origins",
+   "Myth-busting",
+   "Lessons"
+  ],
+  "film": "The Story of Chinese Characters",
+  "filmLine": "Chalk writes a popular claim about two characters, wipes it, and traces 射 back three thousand years.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#102019",
+    "#687362",
+    "#c6beaa"
+   ],
+   "accent": "#f6c453",
+   "glow": "#c6beaa",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Chalkboard visual style (Sketch & Board) — Chalkboard — a Sketch & Board look rendered in real time, built for word origins, myth-busting, lessons. Visual direction inspired by the short film “The Story of Chinese Characters”: Chalk writes a popular claim about two characters, wipes it, and traces 射 back three thousand years. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-sketchnote",
+  "lemoSlug": "sketchnote",
+  "num": "17",
+  "name": "Sketchnote",
+  "nameCn": "视觉笔记",
+  "category": "Sketch & Board",
+  "engine": "canvas",
+  "mode": "board",
+  "variant": "sketchnote",
+  "description": "Sketchnote — a Sketch & Board look rendered in real time, built for lecture notes, science explainers, one-page summaries.",
+  "uses": [
+   "Lecture notes",
+   "Science explainers",
+   "One-page summaries"
+  ],
+  "film": "How Bees Make Honey",
+  "filmLine": "One bee makes 1/12 of a teaspoon of honey in her life; the pen follows one yellow drop from flower to jar until the whole page is a poster.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#b3a890",
+    "#f9f8f4",
+    "#fdfcf8"
+   ],
+   "accent": "#b45309",
+   "glow": "#e0b898",
+   "ink": "#12151f",
+   "paper": "#fdfcf8"
+  },
+  "promptFragment": "Sketchnote visual style (Sketch & Board) — Sketchnote — a Sketch & Board look rendered in real time, built for lecture notes, science explainers, one-page summaries. Visual direction inspired by the short film “How Bees Make Honey”: One bee makes 1/12 of a teaspoon of honey in her life; the pen follows one yellow drop from flower to jar until the whole page is a poster. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-stick-explainer",
+  "lemoSlug": "stick-explainer",
+  "num": "18",
+  "name": "Stick-figure Explainer",
+  "nameCn": "火柴人讲解",
+  "category": "Sketch & Board",
+  "engine": "canvas",
+  "mode": "board",
+  "variant": "stick",
+  "description": "Stick-figure Explainer — a Sketch & Board look rendered in real time, built for science explainers, networks & social ideas, data comparisons.",
+  "uses": [
+   "Science explainers",
+   "Networks & social ideas",
+   "Data comparisons"
+  ],
+  "film": "Six Hands Away",
+  "filmLine": "A chain of hands from you to a stranger: tested with letters in 1967, explained by rings that outgrow the Earth, closed around the globe.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#cfb4ac",
+    "#f3f0e9",
+    "#f4f2eb"
+   ],
+   "accent": "#b45309",
+   "glow": "#dab18f",
+   "ink": "#12151f",
+   "paper": "#f4f2eb"
+  },
+  "promptFragment": "Stick-figure Explainer visual style (Sketch & Board) — Stick-figure Explainer — a Sketch & Board look rendered in real time, built for science explainers, networks & social ideas, data comparisons. Visual direction inspired by the short film “Six Hands Away”: A chain of hands from you to a stranger: tested with letters in 1967, explained by rings that outgrow the Earth, closed around the globe. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-ipad-sketch",
+  "lemoSlug": "ipad-sketch",
+  "num": "19",
+  "name": "Tablet Sketch Explainer",
+  "nameCn": "平板速写讲解",
+  "category": "Sketch & Board",
+  "engine": "canvas",
+  "mode": "board",
+  "variant": "tablet",
+  "description": "Tablet Sketch Explainer — a Sketch & Board look rendered in real time, built for food & drink explainers, craft and how-to, lifestyle science.",
+  "uses": [
+   "Food & drink explainers",
+   "Craft and how-to",
+   "Lifestyle science"
+  ],
+  "film": "From Cherry to Cup",
+  "filmLine": "The coffee in your cup turns into a red cherry, then walks back to the cup: ripening, drying, roasting and grinding, one colour change at a time on a single pencil page.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#b69c7c",
+    "#eee6d5",
+    "#f4ebdb"
+   ],
+   "accent": "#b69c7c",
+   "glow": "#dbcbb5",
+   "ink": "#12151f",
+   "paper": "#f4ebdb"
+  },
+  "promptFragment": "Tablet Sketch Explainer visual style (Sketch & Board) — Tablet Sketch Explainer — a Sketch & Board look rendered in real time, built for food & drink explainers, craft and how-to, lifestyle science. Visual direction inspired by the short film “From Cherry to Cup”: The coffee in your cup turns into a red cherry, then walks back to the cup: ripening, drying, roasting and grinding, one colour change at a time on a single pencil page. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-marker-paper",
+  "lemoSlug": "marker-paper",
+  "num": "20",
+  "name": "Marker on Paper",
+  "nameCn": "马克笔白纸速写",
+  "category": "Sketch & Board",
+  "engine": "canvas",
+  "mode": "board",
+  "variant": "marker",
+  "description": "Marker on Paper — a Sketch & Board look rendered in real time, built for worked problems, science explainers, lessons.",
+  "uses": [
+   "Worked problems",
+   "Science explainers",
+   "Lessons"
+  ],
+  "film": "How Far Can You See?",
+  "filmLine": "A felt-tip marker works out how far the horizon is from a beach, then shows that climbing a hundred times higher only lets you see ten times farther.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#aaaaa9",
+    "#faf9f5",
+    "#fcfbf7"
+   ],
+   "accent": "#b45309",
+   "glow": "#dfb898",
+   "ink": "#12151f",
+   "paper": "#fcfbf7"
+  },
+  "promptFragment": "Marker on Paper visual style (Sketch & Board) — Marker on Paper — a Sketch & Board look rendered in real time, built for worked problems, science explainers, lessons. Visual direction inspired by the short film “How Far Can You See?”: A felt-tip marker works out how far the horizon is from a beach, then shows that climbing a hundred times higher only lets you see ten times farther. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-ink-wash",
+  "lemoSlug": "ink-wash",
+  "num": "21",
+  "name": "Chinese Ink Wash",
+  "nameCn": "中国水墨",
+  "category": "Traditional Crafts",
+  "engine": "canvas",
+  "mode": "ink",
+  "variant": "sumi",
+  "description": "Chinese Ink Wash — a Traditional Crafts look rendered in real time, built for wuxia, cultural brands, poetry.",
+  "uses": [
+   "Wuxia",
+   "Cultural brands",
+   "Poetry"
+  ],
+  "film": "The Swordsman and the River",
+  "filmLine": "A swordsman crosses the river on the water and splits the current with a single stroke.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#aba395",
+    "#e8dfcd",
+    "#f2e8d5"
+   ],
+   "accent": "#b45309",
+   "glow": "#d9ac83",
+   "ink": "#12151f",
+   "paper": "#f2e8d5"
+  },
+  "promptFragment": "Chinese Ink Wash visual style (Traditional Crafts) — Chinese Ink Wash — a Traditional Crafts look rendered in real time, built for wuxia, cultural brands, poetry. Visual direction inspired by the short film “The Swordsman and the River”: A swordsman crosses the river on the water and splits the current with a single stroke. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-shadow-puppet",
+  "lemoSlug": "shadow-puppet",
+  "num": "22",
+  "name": "Shadow Puppetry",
+  "nameCn": "皮影戏",
+  "category": "Traditional Crafts",
+  "engine": "canvas",
+  "mode": "ink",
+  "variant": "puppet",
+  "description": "Shadow Puppetry — a Traditional Crafts look rendered in real time, built for myths & folklore, heritage, festivals.",
+  "uses": [
+   "Myths & folklore",
+   "Heritage",
+   "Festivals"
+  ],
+  "film": "Hou Yi Shoots the Suns",
+  "filmLine": "Ten suns scorch the earth until the archer Hou Yi draws his bow, told with leather puppets on a lit screen.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#040101",
+    "#6f562f",
+    "#f2e2b1"
+   ],
+   "accent": "#f2e2b1",
+   "glow": "#cbb179",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Shadow Puppetry visual style (Traditional Crafts) — Shadow Puppetry — a Traditional Crafts look rendered in real time, built for myths & folklore, heritage, festivals. Visual direction inspired by the short film “Hou Yi Shoots the Suns”: Ten suns scorch the earth until the archer Hou Yi draws his bow, told with leather puppets on a lit screen. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-ukiyoe",
+  "lemoSlug": "ukiyoe",
+  "num": "23",
+  "name": "Ukiyo-e",
+  "nameCn": "浮世绘",
+  "category": "Traditional Crafts",
+  "engine": "canvas",
+  "mode": "print",
+  "variant": "ukiyoe",
+  "description": "Ukiyo-e — a Traditional Crafts look rendered in real time, built for travel, japanese culture, poetry.",
+  "uses": [
+   "Travel",
+   "Japanese culture",
+   "Poetry"
+  ],
+  "film": "Toward the Mountain",
+  "filmLine": "A traveller walks toward a distant mountain; every shot is a woodblock print, a great wave at the climax, the mountain and the whole scroll at the end.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#233858",
+    "#bbae92",
+    "#e9dcbf"
+   ],
+   "accent": "#bea57f",
+   "glow": "#d8c6a5",
+   "ink": "#12151f",
+   "paper": "#e9dcbf"
+  },
+  "promptFragment": "Ukiyo-e visual style (Traditional Crafts) — Ukiyo-e — a Traditional Crafts look rendered in real time, built for travel, japanese culture, poetry. Visual direction inspired by the short film “Toward the Mountain”: A traveller walks toward a distant mountain; every shot is a woodblock print, a great wave at the climax, the mountain and the whole scroll at the end. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-papercut-red",
+  "lemoSlug": "papercut-red",
+  "num": "24",
+  "name": "Red Paper-cut",
+  "nameCn": "红色窗花剪纸",
+  "category": "Traditional Crafts",
+  "engine": "canvas",
+  "mode": "paper",
+  "variant": "papercut",
+  "description": "Red Paper-cut — a Traditional Crafts look rendered in real time, built for lunar new year, festive greetings, folk tales.",
+  "uses": [
+   "Lunar New Year",
+   "Festive greetings",
+   "Folk tales"
+  ],
+  "film": "Nian Comes to Town",
+  "filmLine": "On New Year's Eve the beast Nian comes to town, and one girl's giant paper-cut lights up the village to scare it off.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#0e1127",
+    "#383d70",
+    "#9e90b0"
+   ],
+   "accent": "#6a74ad",
+   "glow": "#9c9eb8",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Red Paper-cut visual style (Traditional Crafts) — Red Paper-cut — a Traditional Crafts look rendered in real time, built for lunar new year, festive greetings, folk tales. Visual direction inspired by the short film “Nian Comes to Town”: On New Year's Eve the beast Nian comes to town, and one girl's giant paper-cut lights up the village to scare it off. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-paper-lantern",
+  "lemoSlug": "paper-lantern",
+  "num": "25",
+  "name": "Paper-cut Lightbox",
+  "nameCn": "纸雕灯影",
+  "category": "Traditional Crafts",
+  "engine": "canvas",
+  "mode": "paper",
+  "variant": "lantern",
+  "description": "Paper-cut Lightbox — a Traditional Crafts look rendered in real time, built for journeys and travel, farewells and anniversaries, places and their stories.",
+  "uses": [
+   "Journeys and travel",
+   "Farewells and anniversaries",
+   "Places and their stories"
+  ],
+  "film": "The Last Night Train",
+  "filmLine": "An old night train makes its last run, from a snowy mountain halt through a long tunnel to the sea, its lit windows going out one by one at the end of the line.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#000f2f",
+    "#031b49",
+    "#55608d"
+   ],
+   "accent": "#a2a8c0",
+   "glow": "#69a7e3",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Paper-cut Lightbox visual style (Traditional Crafts) — Paper-cut Lightbox — a Traditional Crafts look rendered in real time, built for journeys and travel, farewells and anniversaries, places and their stories. Visual direction inspired by the short film “The Last Night Train”: An old night train makes its last run, from a snowy mountain halt through a long tunnel to the sea, its lit windows going out one by one at the end of the line. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-stained-glass",
+  "lemoSlug": "stained-glass",
+  "num": "26",
+  "name": "Stained Glass",
+  "nameCn": "彩色玻璃窗",
+  "category": "Traditional Crafts",
+  "engine": "canvas",
+  "mode": "ink",
+  "variant": "glass",
+  "description": "Stained Glass — a Traditional Crafts look rendered in real time, built for legends, heritage, holiday stories.",
+  "uses": [
+   "Legends",
+   "Heritage",
+   "Holiday stories"
+  ],
+  "film": "The Dragon of the East Window",
+  "filmLine": "Sunlight crosses a cathedral window from dawn to dusk, waking each pane of a knight-and-dragon tale.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#060606",
+    "#090a0e",
+    "#3f3f47"
+   ],
+   "accent": "#f6c453",
+   "glow": "#9f9fa3",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Stained Glass visual style (Traditional Crafts) — Stained Glass — a Traditional Crafts look rendered in real time, built for legends, heritage, holiday stories. Visual direction inspired by the short film “The Dragon of the East Window”: Sunlight crosses a cathedral window from dawn to dusk, waking each pane of a knight-and-dragon tale. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-gilded-illumination",
+  "lemoSlug": "gilded-illumination",
+  "num": "27",
+  "name": "Gilded Illumination",
+  "nameCn": "金箔彩绘",
+  "category": "Traditional Crafts",
+  "engine": "canvas",
+  "mode": "ink",
+  "variant": "gilded",
+  "description": "Gilded Illumination — a Traditional Crafts look rendered in real time, built for fables and picture-book stories, holiday and festival shorts, brand and origin stories.",
+  "uses": [
+   "Fables and picture-book stories",
+   "Holiday and festival shorts",
+   "Brand and origin stories"
+  ],
+  "film": "Borrowed Light",
+  "filmLine": "In a painted world where only gold shines, the sun goes out; a girl carries the last lamp up the mountain and gives it its light back.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#1c2661",
+    "#375051",
+    "#ae9d75"
+   ],
+   "accent": "#ae9d75",
+   "glow": "#baa8a3",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Gilded Illumination visual style (Traditional Crafts) — Gilded Illumination — a Traditional Crafts look rendered in real time, built for fables and picture-book stories, holiday and festival shorts, brand and origin stories. Visual direction inspired by the short film “Borrowed Light”: In a painted world where only gold shines, the sun goes out; a girl carries the last lamp up the mountain and gives it its light back. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-risograph",
+  "lemoSlug": "risograph",
+  "num": "28",
+  "name": "Risograph Print",
+  "nameCn": "孔版印刷",
+  "category": "Print & Printmaking",
+  "engine": "canvas",
+  "mode": "print",
+  "variant": "riso",
+  "description": "Risograph Print — a Print & Printmaking look rendered in real time, built for indie brands, zines, lifestyle.",
+  "uses": [
+   "Indie brands",
+   "Zines",
+   "Lifestyle"
+  ],
+  "film": "Sunday Ride",
+  "filmLine": "A Sunday-morning bike ride through the city — bakery, park, riverside — each stop adding an ink until three misregistered plates overprint.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#48498c",
+    "#cccb3f",
+    "#f3ebbe"
+   ],
+   "accent": "#9e9020",
+   "glow": "#c4a256",
+   "ink": "#12151f",
+   "paper": "#f3ebbe"
+  },
+  "promptFragment": "Risograph Print visual style (Print & Printmaking) — Risograph Print — a Print & Printmaking look rendered in real time, built for indie brands, zines, lifestyle. Visual direction inspired by the short film “Sunday Ride”: A Sunday-morning bike ride through the city — bakery, park, riverside — each stop adding an ink until three misregistered plates overprint. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-halftone-dossier",
+  "lemoSlug": "halftone-dossier",
+  "num": "29",
+  "name": "Halftone Dossier",
+  "nameCn": "网点档案",
+  "category": "Print & Printmaking",
+  "engine": "canvas",
+  "mode": "print",
+  "variant": "halftone",
+  "description": "Halftone Dossier — a Print & Printmaking look rendered in real time, built for humour, pet content, social shorts.",
+  "uses": [
+   "Humour",
+   "Pet content",
+   "Social shorts"
+  ],
+  "film": "Case File: Chubby",
+  "filmLine": "A chubby orange cat stands trial for testing gravity and 4 a.m. parkour, and walks free.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#7c615a",
+    "#dad4c6",
+    "#e9e3d0"
+   ],
+   "accent": "#b45309",
+   "glow": "#d4a980",
+   "ink": "#12151f",
+   "paper": "#e9e3d0"
+  },
+  "promptFragment": "Halftone Dossier visual style (Print & Printmaking) — Halftone Dossier — a Print & Printmaking look rendered in real time, built for humour, pet content, social shorts. Visual direction inspired by the short film “Case File: Chubby”: A chubby orange cat stands trial for testing gravity and 4 a.m. parkour, and walks free. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-woodcut",
+  "lemoSlug": "woodcut",
+  "num": "30",
+  "name": "Woodcut Print",
+  "nameCn": "木刻版画",
+  "category": "Print & Printmaking",
+  "engine": "canvas",
+  "mode": "print",
+  "variant": "woodcut",
+  "description": "Woodcut Print — a Print & Printmaking look rendered in real time, built for folk tales, craft brands, book trailers.",
+  "uses": [
+   "Folk tales",
+   "Craft brands",
+   "Book trailers"
+  ],
+  "film": "The Bell Founder",
+  "filmLine": "A village spends a whole winter casting one bell; the first time it rings, the snow stops.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#161615",
+    "#8e8a81",
+    "#f2ebdb"
+   ],
+   "accent": "#f6c453",
+   "glow": "#f2ebdb",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Woodcut Print visual style (Print & Printmaking) — Woodcut Print — a Print & Printmaking look rendered in real time, built for folk tales, craft brands, book trailers. Visual direction inspired by the short film “The Bell Founder”: A village spends a whole winter casting one bell; the first time it rings, the snow stops. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-engraving",
+  "lemoSlug": "engraving",
+  "num": "31",
+  "name": "Copperplate Engraving",
+  "nameCn": "铜版画",
+  "category": "Print & Printmaking",
+  "engine": "canvas",
+  "mode": "print",
+  "variant": "engraving",
+  "description": "Copperplate Engraving — a Print & Printmaking look rendered in real time, built for museum labels, science explainers, brand heritage.",
+  "uses": [
+   "Museum labels",
+   "Science explainers",
+   "Brand heritage"
+  ],
+  "film": "The Honeybee, Plate VII",
+  "filmLine": "A natural-history plate engraves itself: the burin cuts the copper, the bee builds up line by line, and a watercolour wash brings it to life.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#816e52",
+    "#dbcdaa",
+    "#e2d6b9"
+   ],
+   "accent": "#8e856e",
+   "glow": "#816e52",
+   "ink": "#12151f",
+   "paper": "#e2d6b9"
+  },
+  "promptFragment": "Copperplate Engraving visual style (Print & Printmaking) — Copperplate Engraving — a Print & Printmaking look rendered in real time, built for museum labels, science explainers, brand heritage. Visual direction inspired by the short film “The Honeybee, Plate VII”: A natural-history plate engraves itself: the burin cuts the copper, the bee builds up line by line, and a watercolour wash brings it to life. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-silkscreen-poster",
+  "lemoSlug": "silkscreen-poster",
+  "num": "32",
+  "name": "Silkscreen Travel Poster",
+  "nameCn": "丝印旅行海报",
+  "category": "Print & Printmaking",
+  "engine": "canvas",
+  "mode": "print",
+  "variant": "poster",
+  "description": "Silkscreen Travel Poster — a Print & Printmaking look rendered in real time, built for destination guides, tourism, event posters.",
+  "uses": [
+   "Destination guides",
+   "Tourism",
+   "Event posters"
+  ],
+  "film": "The Long Way Home",
+  "filmLine": "A traveller crosses the world one full-bleed screen print at a time, a ticket stub counting the distance from home, until the far side turns into the way back.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#0d1222",
+    "#1f2a54",
+    "#c0b197"
+   ],
+   "accent": "#f6c453",
+   "glow": "#c0b197",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Silkscreen Travel Poster visual style (Print & Printmaking) — Silkscreen Travel Poster — a Print & Printmaking look rendered in real time, built for destination guides, tourism, event posters. Visual direction inspired by the short film “The Long Way Home”: A traveller crosses the world one full-bleed screen print at a time, a ticket stub counting the distance from home, until the far side turns into the way back. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-printed-long-take",
+  "lemoSlug": "printed-long-take",
+  "num": "33",
+  "name": "Scratchboard Long Take",
+  "nameCn": "刮版画长镜头",
+  "category": "Print & Printmaking",
+  "engine": "canvas",
+  "mode": "print",
+  "variant": "scratch",
+  "description": "Scratchboard Long Take — a Print & Printmaking look rendered in real time, built for journeys, wildlife, landscapes.",
+  "uses": [
+   "Journeys",
+   "Wildlife",
+   "Landscapes"
+  ],
+  "film": "Thirty-Three Cranes",
+  "filmLine": "Red-crowned cranes in a Hokkaido valley, one scratchboard take, counted back from 33 to 1,927.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#17181c",
+    "#524e48",
+    "#ac9775"
+   ],
+   "accent": "#ac9775",
+   "glow": "#b2aca4",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Scratchboard Long Take visual style (Print & Printmaking) — Scratchboard Long Take — a Print & Printmaking look rendered in real time, built for journeys, wildlife, landscapes. Visual direction inspired by the short film “Thirty-Three Cranes”: Red-crowned cranes in a Hokkaido valley, one scratchboard take, counted back from 33 to 1,927. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-pop-art",
+  "lemoSlug": "pop-art",
+  "num": "34",
+  "name": "Pop Art",
+  "nameCn": "波普艺术",
+  "category": "Print & Printmaking",
+  "engine": "canvas",
+  "mode": "print",
+  "variant": "pop",
+  "description": "Pop Art — a Print & Printmaking look rendered in real time, built for everyday-object explainers, brand and product posters, small data stories.",
+  "uses": [
+   "Everyday-object explainers",
+   "Brand and product posters",
+   "Small data stories"
+  ],
+  "film": "The Same Banana",
+  "filmLine": "Almost every banana in the shops is one plant, copied: a wall of identical prints, an old banana eaten black by dots, and a wave of colour that turns into many bananas.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#1c5790",
+    "#d9bf6b",
+    "#f2ecd5"
+   ],
+   "accent": "#9d7e12",
+   "glow": "#d9bf6b",
+   "ink": "#12151f",
+   "paper": "#f2ecd5"
+  },
+  "promptFragment": "Pop Art visual style (Print & Printmaking) — Pop Art — a Print & Printmaking look rendered in real time, built for everyday-object explainers, brand and product posters, small data stories. Visual direction inspired by the short film “The Same Banana”: Almost every banana in the shops is one plant, copied: a wall of identical prints, an old banana eaten black by dots, and a wave of colour that turns into many bananas. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-vintage-collage",
+  "lemoSlug": "vintage-collage",
+  "num": "35",
+  "name": "Vintage Engraving Collage",
+  "nameCn": "复古版画拼贴",
+  "category": "Print & Printmaking",
+  "engine": "canvas",
+  "mode": "print",
+  "variant": "collage",
+  "description": "Vintage Engraving Collage — a Print & Printmaking look rendered in real time, built for the history of an object, magazine-style explainers on ideas and society, archive and collecting stories.",
+  "uses": [
+   "The history of an object",
+   "Magazine-style explainers on ideas and society",
+   "Archive and collecting stories"
+  ],
+  "film": "The Inverted Jenny",
+  "filmLine": "A 1918 airmail sheet printed with its plane upside down: bought for $24, cut up and scattered, and number 66 is still missing.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#8c503f",
+    "#cac3af",
+    "#f3ead4"
+   ],
+   "accent": "#c49678",
+   "glow": "#e0c8af",
+   "ink": "#12151f",
+   "paper": "#f3ead4"
+  },
+  "promptFragment": "Vintage Engraving Collage visual style (Print & Printmaking) — Vintage Engraving Collage — a Print & Printmaking look rendered in real time, built for the history of an object, magazine-style explainers on ideas and society, archive and collecting stories. Visual direction inspired by the short film “The Inverted Jenny”: A 1918 airmail sheet printed with its plane upside down: bought for $24, cut up and scattered, and number 66 is still missing. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-swiss-motion",
+  "lemoSlug": "swiss-motion",
+  "num": "36",
+  "name": "Swiss Motion Graphics",
+  "nameCn": "瑞士动态排版",
+  "category": "Graphic & Type",
+  "engine": "canvas",
+  "mode": "motion",
+  "variant": "swiss",
+  "description": "Swiss Motion Graphics — a Graphic & Type look rendered in real time, built for brand identity, events, design education.",
+  "uses": [
+   "Brand identity",
+   "Events",
+   "Design education"
+  ],
+  "film": "Five Rules for a Poster",
+  "filmLine": "A concert poster lays itself out by five Swiss design rules; the fifth is to break just one.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#8a5153",
+    "#e9e9e7",
+    "#ffffff"
+   ],
+   "accent": "#8a5153",
+   "glow": "#d0b9ba",
+   "ink": "#12151f",
+   "paper": "#ffffff"
+  },
+  "promptFragment": "Swiss Motion Graphics visual style (Graphic & Type) — Swiss Motion Graphics — a Graphic & Type look rendered in real time, built for brand identity, events, design education. Visual direction inspired by the short film “Five Rules for a Poster”: A concert poster lays itself out by five Swiss design rules; the fifth is to break just one. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-spy-titles",
+  "lemoSlug": "spy-titles",
+  "num": "37",
+  "name": "60s Spy Title Sequence",
+  "nameCn": "60s 间谍片头",
+  "category": "Graphic & Type",
+  "engine": "canvas",
+  "mode": "motion",
+  "variant": "spy",
+  "description": "60s Spy Title Sequence — a Graphic & Type look rendered in real time, built for title sequences, event openers, trailers.",
+  "uses": [
+   "Title sequences",
+   "Event openers",
+   "Trailers"
+  ],
+  "film": "The Velvet Cipher",
+  "filmLine": "Opening titles for an imaginary 1964 spy film: a chase for a stolen key until the shapes lock into the title.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#191613",
+    "#bd3620",
+    "#c1563f"
+   ],
+   "accent": "#e19285",
+   "glow": "#869ec8",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "60s Spy Title Sequence visual style (Graphic & Type) — 60s Spy Title Sequence — a Graphic & Type look rendered in real time, built for title sequences, event openers, trailers. Visual direction inspired by the short film “The Velvet Cipher”: Opening titles for an imaginary 1964 spy film: a chase for a stolen key until the shapes lock into the title. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-art-deco",
+  "lemoSlug": "art-deco",
+  "num": "38",
+  "name": "Art Deco",
+  "nameCn": "装饰艺术",
+  "category": "Graphic & Type",
+  "engine": "canvas",
+  "mode": "type",
+  "variant": "deco",
+  "description": "Art Deco — a Graphic & Type look rendered in real time, built for luxury & hospitality, galas, invitations.",
+  "uses": [
+   "Luxury & hospitality",
+   "Galas",
+   "Invitations"
+  ],
+  "film": "Midnight at the Starlight Hotel",
+  "filmLine": "A grand hotel, 1930: a bellboy races lifts and revolving doors to deliver one letter before midnight.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#030202",
+    "#19150b",
+    "#41351e"
+   ],
+   "accent": "#f6c453",
+   "glow": "#fadfa0",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Art Deco visual style (Graphic & Type) — Art Deco — a Graphic & Type look rendered in real time, built for luxury & hospitality, galas, invitations. Visual direction inspired by the short film “Midnight at the Starlight Hotel”: A grand hotel, 1930: a bellboy races lifts and revolving doors to deliver one letter before midnight. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-pictogram-motion",
+  "lemoSlug": "pictogram-motion",
+  "num": "39",
+  "name": "Pictogram Motion",
+  "nameCn": "象形运动图形",
+  "category": "Graphic & Type",
+  "engine": "canvas",
+  "mode": "motion",
+  "variant": "pictogram",
+  "description": "Pictogram Motion — a Graphic & Type look rendered in real time, built for public services and city stories, brand and event identity films, explainers told through signs and objects.",
+  "uses": [
+   "Public services and city stories",
+   "Brand and event identity films",
+   "Explainers told through signs and objects"
+  ],
+  "film": "Left Behind",
+  "filmLine": "A yellow umbrella left on a bus waits out a sunny day on the lost-property shelf, then opens with 312 others when the storm comes back: objects, vehicles, weather and signs as beat-locked geometric pictograms.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#036d60",
+    "#0e8171",
+    "#b8d1c0"
+   ],
+   "accent": "#2e9182",
+   "glow": "#b8d1c0",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Pictogram Motion visual style (Graphic & Type) — Pictogram Motion — a Graphic & Type look rendered in real time, built for public services and city stories, brand and event identity films, explainers told through signs and objects. Visual direction inspired by the short film “Left Behind”: A yellow umbrella left on a bus waits out a sunny day on the lost-property shelf, then opens with 312 others when the storm comes back: objects, vehicles, weather and signs as beat-locked geometric pictograms. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-bauhaus-shapes",
+  "lemoSlug": "bauhaus-shapes",
+  "num": "40",
+  "name": "Bauhaus Shapes",
+  "nameCn": "包豪斯几何",
+  "category": "Graphic & Type",
+  "engine": "canvas",
+  "mode": "motion",
+  "variant": "bauhaus",
+  "description": "Bauhaus Shapes — a Graphic & Type look rendered in real time, built for finance and economics explainers, mechanisms and principles, titles and chapter cards.",
+  "uses": [
+   "Finance and economics explainers",
+   "Mechanisms and principles",
+   "Titles and chapter cards"
+  ],
+  "film": "COMPOUND",
+  "filmLine": "One dot doubles every ten years: 128 after seventy, 6.02 without compounding, and the last ten years are worth all the rest.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#1d30b2",
+    "#f1ecc1",
+    "#fcfbf6"
+   ],
+   "accent": "#9d997d",
+   "glow": "#2238c7",
+   "ink": "#12151f",
+   "paper": "#fcfbf6"
+  },
+  "promptFragment": "Bauhaus Shapes visual style (Graphic & Type) — Bauhaus Shapes — a Graphic & Type look rendered in real time, built for finance and economics explainers, mechanisms and principles, titles and chapter cards. Visual direction inspired by the short film “COMPOUND”: One dot doubles every ten years: 128 after seventy, 6.02 without compounding, and the last ten years are worth all the rest. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-flat-space-explainer",
+  "lemoSlug": "flat-space-explainer",
+  "num": "41",
+  "name": "Scale Zoom Explainer",
+  "nameCn": "扁平尺度漫游",
+  "category": "Graphic & Type",
+  "engine": "canvas",
+  "mode": "motion",
+  "variant": "zoom",
+  "description": "Scale Zoom Explainer — a Graphic & Type look rendered in real time, built for science explainers, scale and size, classroom.",
+  "uses": [
+   "Science explainers",
+   "Scale and size",
+   "Classroom"
+  ],
+  "film": "The Long Way Down",
+  "filmLine": "A little probe whose eye is a zoom lens fires a dotted sight line at each next stop and takes us from the Milky Way down to a virus.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#1a1e52",
+    "#1d2154",
+    "#5b6092"
+   ],
+   "accent": "#a5a8c3",
+   "glow": "#6ba7e4",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Scale Zoom Explainer visual style (Graphic & Type) — Scale Zoom Explainer — a Graphic & Type look rendered in real time, built for science explainers, scale and size, classroom. Visual direction inspired by the short film “The Long Way Down”: A little probe whose eye is a zoom lens fires a dotted sight line at each next stop and takes us from the Milky Way down to a virus. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-text-flash-cuts",
+  "lemoSlug": "text-flash-cuts",
+  "num": "42",
+  "name": "Text Flash Cuts",
+  "nameCn": "文字闪切",
+  "category": "Graphic & Type",
+  "engine": "canvas",
+  "mode": "type",
+  "variant": "flash",
+  "description": "Text Flash Cuts — a Graphic & Type look rendered in real time, built for suspense & drama trailers, title sequences, manifesto films.",
+  "uses": [
+   "Suspense & drama trailers",
+   "Title sequences",
+   "Manifesto films"
+  ],
+  "film": "Behind You",
+  "filmLine": "A letter, a phone call, a wall of windows, thirteen steps: the girl who told him not to look back is always one step closer, until she turns her head.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#09090b",
+    "#d41d31",
+    "#f5f3ec"
+   ],
+   "accent": "#f6c453",
+   "glow": "#ea8a94",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Text Flash Cuts visual style (Graphic & Type) — Text Flash Cuts — a Graphic & Type look rendered in real time, built for suspense & drama trailers, title sequences, manifesto films. Visual direction inspired by the short film “Behind You”: A letter, a phone call, a wall of windows, thirteen steps: the girl who told him not to look back is always one step closer, until she turns her head. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-silhouette-rhythm",
+  "lemoSlug": "silhouette-rhythm",
+  "num": "43",
+  "name": "Silhouette Rhythm",
+  "nameCn": "剪影律动",
+  "category": "Graphic & Type",
+  "engine": "canvas",
+  "mode": "type",
+  "variant": "silhouette",
+  "description": "Silhouette Rhythm — a Graphic & Type look rendered in real time, built for music videos, sports and team films, nature and festival openers.",
+  "uses": [
+   "Music videos",
+   "Sports and team films",
+   "Nature and festival openers"
+  ],
+  "film": "Half a Beat",
+  "filmLine": "A flock of flamingos moves on every beat, and one young bird is always half a beat late; the ripples the others left on the water teach it the beat.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#a13b59",
+    "#f08d6a",
+    "#fce8a1"
+   ],
+   "accent": "#a2784e",
+   "glow": "#ec5e6a",
+   "ink": "#12151f",
+   "paper": "#fce8a1"
+  },
+  "promptFragment": "Silhouette Rhythm visual style (Graphic & Type) — Silhouette Rhythm — a Graphic & Type look rendered in real time, built for music videos, sports and team films, nature and festival openers. Visual direction inspired by the short film “Half a Beat”: A flock of flamingos moves on every beat, and one young bird is always half a beat late; the ripples the others left on the water teach it the beat. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-blueprint",
+  "lemoSlug": "blueprint",
+  "num": "44",
+  "name": "Blueprint",
+  "nameCn": "工程蓝图",
+  "category": "Line Diagrams",
+  "engine": "canvas",
+  "mode": "blueprint",
+  "variant": null,
+  "description": "Blueprint — a Line Diagrams look rendered in real time, built for engineering, hardware launches, tech explainers.",
+  "uses": [
+   "Engineering",
+   "Hardware launches",
+   "Tech explainers"
+  ],
+  "film": "Patent Pending: The Cloud Catcher",
+  "filmLine": "An inventor's blueprint draws, explodes and assembles a cloud-catching machine, and its revision cloud starts to rain.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#1a366c",
+    "#1f4180",
+    "#536c9a"
+   ],
+   "accent": "#a0aec7",
+   "glow": "#68aae6",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Blueprint visual style (Line Diagrams) — Blueprint — a Line Diagrams look rendered in real time, built for engineering, hardware launches, tech explainers. Visual direction inspired by the short film “Patent Pending: The Cloud Catcher”: An inventor's blueprint draws, explodes and assembles a cloud-catching machine, and its revision cloud starts to rain. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-iso-infographic",
+  "lemoSlug": "iso-infographic",
+  "num": "45",
+  "name": "Isometric Infographic",
+  "nameCn": "等距信息图",
+  "category": "Line Diagrams",
+  "engine": "canvas",
+  "mode": "blueprint",
+  "variant": "iso",
+  "description": "Isometric Infographic — a Line Diagrams look rendered in real time, built for process explainers, supply chains, annual reports.",
+  "uses": [
+   "Process explainers",
+   "Supply chains",
+   "Annual reports"
+  ],
+  "film": "From Bean to Cup",
+  "filmLine": "A coffee's journey from the plantation to your hands, across one isometric world.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#759790",
+    "#f2e6cf",
+    "#f4ebd9"
+   ],
+   "accent": "#b45309",
+   "glow": "#d9ab80",
+   "ink": "#12151f",
+   "paper": "#f4ebd9"
+  },
+  "promptFragment": "Isometric Infographic visual style (Line Diagrams) — Isometric Infographic — a Line Diagrams look rendered in real time, built for process explainers, supply chains, annual reports. Visual direction inspired by the short film “From Bean to Cup”: A coffee's journey from the plantation to your hands, across one isometric world. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-teardown",
+  "lemoSlug": "teardown",
+  "num": "46",
+  "name": "Exploded Teardown",
+  "nameCn": "产品拆解",
+  "category": "Line Diagrams",
+  "engine": "canvas",
+  "mode": "blueprint",
+  "variant": "teardown",
+  "description": "Exploded Teardown — a Line Diagrams look rendered in real time, built for hardware launches, product pages, spec explainers.",
+  "uses": [
+   "Hardware launches",
+   "Product pages",
+   "Spec explainers"
+  ],
+  "film": "21 Keys, Opened",
+  "filmLine": "Half an open-source keyboard comes apart in one orbit, down to the chip, then closes with its real dimensions.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#030404",
+    "#111215",
+    "#7d7d7e"
+   ],
+   "accent": "#f6c453",
+   "glow": "#7d7d7e",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Exploded Teardown visual style (Line Diagrams) — Exploded Teardown — a Line Diagrams look rendered in real time, built for hardware launches, product pages, spec explainers. Visual direction inspired by the short film “21 Keys, Opened”: Half an open-source keyboard comes apart in one orbit, down to the chip, then closes with its real dimensions. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-hardcore-info",
+  "lemoSlug": "hardcore-info",
+  "num": "47",
+  "name": "Line-Art Cutaway",
+  "nameCn": "线稿剖面图解",
+  "category": "Line Diagrams",
+  "engine": "canvas",
+  "mode": "blueprint",
+  "variant": "cutaway",
+  "description": "Line-Art Cutaway — a Line Diagrams look rendered in real time, built for hardware explainers, product engineering, science education.",
+  "uses": [
+   "Hardware explainers",
+   "Product engineering",
+   "Science education"
+  ],
+  "film": "Where Is Your Phone's Antenna?",
+  "filmLine": "A phone loses signal when held by the corner; taken apart, its metal frame turns out to be the antenna, cut into pieces your hand can bridge.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#c1bcb6",
+    "#f6f5f0",
+    "#f7f7f2"
+   ],
+   "accent": "#b45309",
+   "glow": "#dcb494",
+   "ink": "#12151f",
+   "paper": "#f7f7f2"
+  },
+  "promptFragment": "Line-Art Cutaway visual style (Line Diagrams) — Line-Art Cutaway — a Line Diagrams look rendered in real time, built for hardware explainers, product engineering, science education. Visual direction inspired by the short film “Where Is Your Phone's Antenna?”: A phone loses signal when held by the corner; taken apart, its metal frame turns out to be the antenna, cut into pieces your hand can bridge. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-precise-mechanism",
+  "lemoSlug": "precise-mechanism",
+  "num": "48",
+  "name": "Color-Coded Mechanism",
+  "nameCn": "分色机械图解",
+  "category": "Line Diagrams",
+  "engine": "canvas",
+  "mode": "blueprint",
+  "variant": "mechanism",
+  "description": "Color-Coded Mechanism — a Line Diagrams look rendered in real time, built for how machines work, product and engineering explainers, science teaching.",
+  "uses": [
+   "How machines work",
+   "Product and engineering explainers",
+   "Science teaching"
+  ],
+  "film": "Three Systems Keep the Time",
+  "filmLine": "A watch with no battery is cut open: its three systems are dyed one by one, the train races when the escapement is pulled out, and one slowed tick lets it all out again.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#a0a085",
+    "#f3f0e8",
+    "#f5f2eb"
+   ],
+   "accent": "#b45309",
+   "glow": "#dbb291",
+   "ink": "#12151f",
+   "paper": "#f5f2eb"
+  },
+  "promptFragment": "Color-Coded Mechanism visual style (Line Diagrams) — Color-Coded Mechanism — a Line Diagrams look rendered in real time, built for how machines work, product and engineering explainers, science teaching. Visual direction inspired by the short film “Three Systems Keep the Time”: A watch with no battery is cut open: its three systems are dyed one by one, the train races when the escapement is pulled out, and one slowed tick lets it all out again. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-instruction-manual",
+  "lemoSlug": "instruction-manual",
+  "num": "49",
+  "name": "Instruction Manual Art",
+  "nameCn": "说明书插画",
+  "category": "Line Diagrams",
+  "engine": "canvas",
+  "mode": "blueprint",
+  "variant": "manual",
+  "description": "Instruction Manual Art — a Line Diagrams look rendered in real time, built for assembly and set-up guides, safety instructions, product onboarding.",
+  "uses": [
+   "Assembly and set-up guides",
+   "Safety instructions",
+   "Product onboarding"
+  ],
+  "film": "Step Ten",
+  "filmLine": "Two first-timers build a crib from a flat-pack manual, ten steps on one 45° page; step ten was never in the manual.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#cbc7c1",
+    "#f5f1e9",
+    "#f7f5ef"
+   ],
+   "accent": "#b45309",
+   "glow": "#dbb28f",
+   "ink": "#12151f",
+   "paper": "#f7f5ef"
+  },
+  "promptFragment": "Instruction Manual Art visual style (Line Diagrams) — Instruction Manual Art — a Line Diagrams look rendered in real time, built for assembly and set-up guides, safety instructions, product onboarding. Visual direction inspired by the short film “Step Ten”: Two first-timers build a crib from a flat-pack manual, ten steps on one 45° page; step ten was never in the manual. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-pen-plotter",
+  "lemoSlug": "pen-plotter",
+  "num": "50",
+  "name": "Pen Plotter",
+  "nameCn": "笔式绘图仪",
+  "category": "Line Diagrams",
+  "engine": "canvas",
+  "mode": "blueprint",
+  "variant": "plotter",
+  "description": "Pen Plotter — a Line Diagrams look rendered in real time, built for maps and terrain, measurements and records, generative and data drawings.",
+  "uses": [
+   "Maps and terrain",
+   "Measurements and records",
+   "Generative and data drawings"
+  ],
+  "film": "8848.86",
+  "filmLine": "At night under a desk lamp, a pen plotter draws Mount Qomolangma from real elevation data with four pens, and writes its height last.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#58322b",
+    "#b79678",
+    "#cfb294"
+   ],
+   "accent": "#877460",
+   "glow": "#a48367",
+   "ink": "#12151f",
+   "paper": "#cfb294"
+  },
+  "promptFragment": "Pen Plotter visual style (Line Diagrams) — Pen Plotter — a Line Diagrams look rendered in real time, built for maps and terrain, measurements and records, generative and data drawings. Visual direction inspired by the short film “8848.86”: At night under a desk lamp, a pen plotter draws Mount Qomolangma from real elevation data with four pens, and writes its height last. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-assembly-line-diagram",
+  "lemoSlug": "assembly-line-diagram",
+  "num": "51",
+  "name": "Assembly-Line Diagram",
+  "nameCn": "流水线图解",
+  "category": "Line Diagrams",
+  "engine": "canvas",
+  "mode": "blueprint",
+  "variant": "assembly",
+  "description": "Assembly-Line Diagram — a Line Diagrams look rendered in real time, built for how a process works, biology and medicine, supply chains and pipelines.",
+  "uses": [
+   "How a process works",
+   "Biology and medicine",
+   "Supply chains and pipelines"
+  ],
+  "film": "The Disassembly Line",
+  "filmLine": "A body cut open as a factory that runs backwards: a 12:30 sandwich is taken apart station by station, and six hours later it runs for the bus.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#3c3f51",
+    "#d3cec5",
+    "#eee9de"
+   ],
+   "accent": "#87765f",
+   "glow": "#c2b7a6",
+   "ink": "#12151f",
+   "paper": "#eee9de"
+  },
+  "promptFragment": "Assembly-Line Diagram visual style (Line Diagrams) — Assembly-Line Diagram — a Line Diagrams look rendered in real time, built for how a process works, biology and medicine, supply chains and pipelines. Visual direction inspired by the short film “The Disassembly Line”: A body cut open as a factory that runs backwards: a 12:30 sandwich is taken apart station by station, and six hours later it runs for the bus. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-rubber-hose",
+  "lemoSlug": "rubber-hose",
+  "num": "52",
+  "name": "1930s Rubber Hose Cartoon",
+  "nameCn": "1930s 橡皮管卡通",
+  "category": "Cartoons",
+  "engine": "canvas",
+  "mode": "comic",
+  "variant": "hose",
+  "description": "1930s Rubber Hose Cartoon — a Cartoons look rendered in real time, built for food & drink, retro ads, kids.",
+  "uses": [
+   "Food & drink",
+   "Retro ads",
+   "Kids"
+  ],
+  "film": "Coffee Cup Chase",
+  "filmLine": "A coffee cup chases a runaway sugar cube around the kitchen, 1930s-cartoon style.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#000000",
+    "#65635d",
+    "#bab9b4"
+   ],
+   "accent": "#f6c453",
+   "glow": "#bab9b4",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "1930s Rubber Hose Cartoon visual style (Cartoons) — 1930s Rubber Hose Cartoon — a Cartoons look rendered in real time, built for food & drink, retro ads, kids. Visual direction inspired by the short film “Coffee Cup Chase”: A coffee cup chases a runaway sugar cube around the kitchen, 1930s-cartoon style. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-cel-anime-80s",
+  "lemoSlug": "cel-anime-80s",
+  "num": "53",
+  "name": "80s Cel Anime",
+  "nameCn": "80 年代赛璐璐动画",
+  "category": "Cartoons",
+  "engine": "canvas",
+  "mode": "anime",
+  "variant": "cel80",
+  "description": "80s Cel Anime — a Cartoons look rendered in real time, built for music videos, game trailers, nostalgia.",
+  "uses": [
+   "Music videos",
+   "Game trailers",
+   "Nostalgia"
+  ],
+  "film": "City Lights, 1987",
+  "filmLine": "A courier girl rides through a rain-soaked neon city to deliver a tape before the dawn launch.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#040313",
+    "#0f092f",
+    "#bf91b7"
+   ],
+   "accent": "#bf91b7",
+   "glow": "#dcc2d7",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "80s Cel Anime visual style (Cartoons) — 80s Cel Anime — a Cartoons look rendered in real time, built for music videos, game trailers, nostalgia. Visual direction inspired by the short film “City Lights, 1987”: A courier girl rides through a rain-soaked neon city to deliver a tape before the dawn launch. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-scifi-toon",
+  "lemoSlug": "scifi-toon",
+  "num": "54",
+  "name": "Sci-Fi Sitcom Toon",
+  "nameCn": "科幻情景喜剧卡通",
+  "category": "Cartoons",
+  "engine": "canvas",
+  "mode": "flat",
+  "variant": "scifi",
+  "description": "Sci-Fi Sitcom Toon — a Cartoons look rendered in real time, built for comedy, tech brands, social shorts.",
+  "uses": [
+   "Comedy",
+   "Tech brands",
+   "Social shorts"
+  ],
+  "film": "Coffee Run",
+  "filmLine": "A jaded genius opens a portal just to buy coffee and tumbles through ever-stranger universes.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#426554",
+    "#87c186",
+    "#b4d5b0"
+   ],
+   "accent": "#87c186",
+   "glow": "#7b6d62",
+   "ink": "#12151f",
+   "paper": "#b4d5b0"
+  },
+  "promptFragment": "Sci-Fi Sitcom Toon visual style (Cartoons) — Sci-Fi Sitcom Toon — a Cartoons look rendered in real time, built for comedy, tech brands, social shorts. Visual direction inspired by the short film “Coffee Run”: A jaded genius opens a portal just to buy coffee and tumbles through ever-stranger universes. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-midcentury-toon",
+  "lemoSlug": "midcentury-toon",
+  "num": "55",
+  "name": "Mid-century Cartoon",
+  "nameCn": "50s 扁平卡通",
+  "category": "Cartoons",
+  "engine": "canvas",
+  "mode": "flat",
+  "variant": "midcentury",
+  "description": "Mid-century Cartoon — a Cartoons look rendered in real time, built for set-up guides, help centres, how-to.",
+  "uses": [
+   "Set-up guides",
+   "Help centres",
+   "How-to"
+  ],
+  "film": "Meet Pip",
+  "filmLine": "A robot vacuum set up in three steps, told like a 1950s classroom film.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#988572",
+    "#f1e6d2",
+    "#f7edd9"
+   ],
+   "accent": "#8a796a",
+   "glow": "#cbbfad",
+   "ink": "#12151f",
+   "paper": "#f7edd9"
+  },
+  "promptFragment": "Mid-century Cartoon visual style (Cartoons) — Mid-century Cartoon — a Cartoons look rendered in real time, built for set-up guides, help centres, how-to. Visual direction inspired by the short film “Meet Pip”: A robot vacuum set up in three steps, told like a 1950s classroom film. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-comic-history",
+  "lemoSlug": "comic-history",
+  "num": "56",
+  "name": "Comic History Cartoon",
+  "nameCn": "搞笑历史卡通",
+  "category": "Cartoons",
+  "engine": "canvas",
+  "mode": "comic",
+  "variant": "history",
+  "description": "Comic History Cartoon — a Cartoons look rendered in real time, built for territorial changes in history, light explainers on geopolitics, market share and turf-war stories.",
+  "uses": [
+   "Territorial changes in history",
+   "Light explainers on geopolitics",
+   "Market share and turf-war stories"
+  ],
+  "film": "One Piece of Paper",
+  "filmLine": "Alsace-Lorraine changed hands four times between 1871 and 1945: each time someone tore off the paper and pasted a new piece, and the woman living on it never moved.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#46494e",
+    "#7b95bd",
+    "#bfc3ab"
+   ],
+   "accent": "#c39b5d",
+   "glow": "#7b95bd",
+   "ink": "#12151f",
+   "paper": "#bfc3ab"
+  },
+  "promptFragment": "Comic History Cartoon visual style (Cartoons) — Comic History Cartoon — a Cartoons look rendered in real time, built for territorial changes in history, light explainers on geopolitics, market share and turf-war stories. Visual direction inspired by the short film “One Piece of Paper”: Alsace-Lorraine changed hands four times between 1871 and 1945: each time someone tore off the paper and pasted a new piece, and the woman living on it never moved. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-manga-panels",
+  "lemoSlug": "manga-panels",
+  "num": "57",
+  "name": "Manga Panels",
+  "nameCn": "黑白漫画分格",
+  "category": "Cartoons",
+  "engine": "canvas",
+  "mode": "comic",
+  "variant": "manga",
+  "description": "Manga Panels — a Cartoons look rendered in real time, built for music videos, product launches, anime openings.",
+  "uses": [
+   "Music videos",
+   "Product launches",
+   "Anime openings"
+  ],
+  "film": "KOMA ONE: Thirty Frames a Second",
+  "filmLine": "A street photographer chases a running light to the moment the pigeons rise; her pocket camera splits that second into thirty panels.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#1b1c1b",
+    "#beb7b1",
+    "#f4f1e8"
+   ],
+   "accent": "#b45309",
+   "glow": "#dab28f",
+   "ink": "#12151f",
+   "paper": "#f4f1e8"
+  },
+  "promptFragment": "Manga Panels visual style (Cartoons) — Manga Panels — a Cartoons look rendered in real time, built for music videos, product launches, anime openings. Visual direction inspired by the short film “KOMA ONE: Thirty Frames a Second”: A street photographer chases a running light to the moment the pigeons rise; her pocket camera splits that second into thirty panels. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-pixel-rpg",
+  "lemoSlug": "pixel-rpg",
+  "num": "58",
+  "name": "16-bit Pixel RPG",
+  "nameCn": "16-bit 像素 RPG",
+  "category": "Games",
+  "engine": "canvas",
+  "mode": "crt",
+  "variant": "pixel",
+  "description": "16-bit Pixel RPG — a Games look rendered in real time, built for game trailers, recaps, nostalgia.",
+  "uses": [
+   "Game trailers",
+   "Recaps",
+   "Nostalgia"
+  ],
+  "film": "The Last Save Point",
+  "filmLine": "At the final boss door a hero saves the game, and the save screen replays the whole journey.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#242840",
+    "#4e5f7d",
+    "#fefbea"
+   ],
+   "accent": "#9ea7b8",
+   "glow": "#fefbea",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "16-bit Pixel RPG visual style (Games) — 16-bit Pixel RPG — a Games look rendered in real time, built for game trailers, recaps, nostalgia. Visual direction inspired by the short film “The Last Save Point”: At the final boss door a hero saves the game, and the save screen replays the whole journey. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-hd-2d",
+  "lemoSlug": "hd-2d",
+  "num": "59",
+  "name": "2.5D Pixel Art",
+  "nameCn": "2.5D 像素",
+  "category": "Games",
+  "engine": "webgl",
+  "mode": null,
+  "variant": null,
+  "description": "2.5D Pixel Art — a Games look rendered in real time, built for game trailers, fantasy, story films.",
+  "uses": [
+   "Game trailers",
+   "Fantasy",
+   "Story films"
+  ],
+  "film": "The Lampbearer",
+  "filmLine": "The lighthouse goes dark; a girl carries the last flame through a night forest and up the storm cliffs.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#040103",
+    "#04193a",
+    "#b77b41"
+   ],
+   "accent": "#b77b41",
+   "glow": "#ac9a98",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "2.5D Pixel Art visual style (Games) — 2.5D Pixel Art — a Games look rendered in real time, built for game trailers, fantasy, story films. Visual direction inspired by the short film “The Lampbearer”: The lighthouse goes dark; a girl carries the last flame through a night forest and up the storm cliffs. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-microgame",
+  "lemoSlug": "microgame",
+  "num": "60",
+  "name": "Microgame Frenzy",
+  "nameCn": "微游戏快闪",
+  "category": "Games",
+  "engine": "canvas",
+  "mode": "crt",
+  "variant": "hud",
+  "description": "Microgame Frenzy — a Games look rendered in real time, built for game trailers, onboarding, social shorts.",
+  "uses": [
+   "Game trailers",
+   "Onboarding",
+   "Social shorts"
+  ],
+  "film": "Five-Second Astronaut",
+  "filmLine": "A clumsy cadet survives a five-second boot camp, faster and faster, until the boss: landing home.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#3e115b",
+    "#653e78",
+    "#dcdbc3"
+   ],
+   "accent": "#d9a2ad",
+   "glow": "#aca06a",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Microgame Frenzy visual style (Games) — Microgame Frenzy — a Games look rendered in real time, built for game trailers, onboarding, social shorts. Visual direction inspired by the short film “Five-Second Astronaut”: A clumsy cadet survives a five-second boot camp, faster and faster, until the boss: landing home. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-game-show",
+  "lemoSlug": "game-show",
+  "num": "61",
+  "name": "Rhythm Game Show",
+  "nameCn": "节奏综艺",
+  "category": "Games",
+  "engine": "canvas",
+  "mode": "type",
+  "variant": "gameshow",
+  "description": "Rhythm Game Show — a Games look rendered in real time, built for tech timelines, year in review, variety shows.",
+  "uses": [
+   "Tech timelines",
+   "Year in review",
+   "Variety shows"
+  ],
+  "film": "Rhythm of AI, 1997 → 2026",
+  "filmLine": "The history of AI as a rhythm game: models take the stage on the beat, and a report card closes the show.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#3d2e71",
+    "#6b50b9",
+    "#9f7187"
+   ],
+   "accent": "#ae9fda",
+   "glow": "#cfb8c3",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Rhythm Game Show visual style (Games) — Rhythm Game Show — a Games look rendered in real time, built for tech timelines, year in review, variety shows. Visual direction inspired by the short film “Rhythm of AI, 1997 → 2026”: The history of AI as a rhythm game: models take the stage on the beat, and a report card closes the show. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-ascii-crt",
+  "lemoSlug": "ascii-crt",
+  "num": "62",
+  "name": "CRT ASCII Terminal",
+  "nameCn": "CRT 字符终端",
+  "category": "Film & Tape",
+  "engine": "canvas",
+  "mode": "crt",
+  "variant": "ascii",
+  "description": "CRT ASCII Terminal — a Film & Tape look rendered in real time, built for developer tools, sci-fi, tech brands.",
+  "uses": [
+   "Developer tools",
+   "Sci-fi",
+   "Tech brands"
+  ],
+  "film": "Tranquility.log",
+  "filmLine": "A moon-base AI wakes after forty years to a signal from Earth, and replies by drawing “home” in characters.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#030301",
+    "#1c1206",
+    "#645c3e"
+   ],
+   "accent": "#f6c453",
+   "glow": "#b2ae9e",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "CRT ASCII Terminal visual style (Film & Tape) — CRT ASCII Terminal — a Film & Tape look rendered in real time, built for developer tools, sci-fi, tech brands. Visual direction inspired by the short film “Tranquility.log”: A moon-base AI wakes after forty years to a signal from Earth, and replies by drawing “home” in characters. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-silent-film",
+  "lemoSlug": "silent-film",
+  "num": "63",
+  "name": "1920s Silent Film",
+  "nameCn": "1920s 默片",
+  "category": "Film & Tape",
+  "engine": "canvas",
+  "mode": "crt",
+  "variant": "silent",
+  "description": "1920s Silent Film — a Film & Tape look rendered in real time, built for comedy, retro brands, silent storytelling.",
+  "uses": [
+   "Comedy",
+   "Retro brands",
+   "Silent storytelling"
+  ],
+  "film": "The Runaway Loaf",
+  "filmLine": "A baker's boy chases a runaway loaf downhill, then breaks it in half for a hungry girl.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#070403",
+    "#9a9792",
+    "#e5e4e2"
+   ],
+   "accent": "#f6c453",
+   "glow": "#e5e4e2",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "1920s Silent Film visual style (Film & Tape) — 1920s Silent Film — a Film & Tape look rendered in real time, built for comedy, retro brands, silent storytelling. Visual direction inspired by the short film “The Runaway Loaf”: A baker's boy chases a runaway loaf downhill, then breaks it in half for a hungry girl. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-backrooms",
+  "lemoSlug": "backrooms",
+  "num": "64",
+  "name": "Liminal Found Footage",
+  "nameCn": "后室录像带",
+  "category": "Film & Tape",
+  "engine": "canvas",
+  "mode": "cinematic",
+  "variant": "backrooms",
+  "description": "Liminal Found Footage — a Film & Tape look rendered in real time, built for horror, mystery & arg, game teasers.",
+  "uses": [
+   "Horror",
+   "Mystery & ARG",
+   "Game teasers"
+  ],
+  "film": "Night Shift Orientation",
+  "filmLine": "A new night-shift hire films their first night in an endless yellow office, following the rules on the wall.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#000000",
+    "#675d2f",
+    "#9e9767"
+   ],
+   "accent": "#9e9767",
+   "glow": "#bab49b",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Liminal Found Footage visual style (Film & Tape) — Liminal Found Footage — a Film & Tape look rendered in real time, built for horror, mystery & arg, game teasers. Visual direction inspired by the short film “Night Shift Orientation”: A new night-shift hire films their first night in an endless yellow office, following the rules on the wall. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-scratch-film",
+  "lemoSlug": "scratch-film",
+  "num": "65",
+  "name": "Scratch Film",
+  "nameCn": "胶片直刻",
+  "category": "Film & Tape",
+  "engine": "canvas",
+  "mode": "crt",
+  "variant": "scratch",
+  "description": "Scratch Film — a Film & Tape look rendered in real time, built for things that happen in the dark, one mark to a whole system, small adventures told in light and shadow.",
+  "uses": [
+   "Things that happen in the dark",
+   "One mark to a whole system",
+   "Small adventures told in light and shadow"
+  ],
+  "film": "The Night Climb",
+  "filmLine": "A finger-long lanternfish climbs half a kilometre in the dark, hides its shadow with its own lights, and turns out to be one of countless animals rising every night.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#0b0908",
+    "#1a1817",
+    "#4c8880"
+   ],
+   "accent": "#4c8880",
+   "glow": "#99a6a4",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Scratch Film visual style (Film & Tape) — Scratch Film — a Film & Tape look rendered in real time, built for things that happen in the dark, one mark to a whole system, small adventures told in light and shadow. Visual direction inspired by the short film “The Night Climb”: A finger-long lanternfish climbs half a kilometre in the dark, hides its shadow with its own lights, and turns out to be one of countless animals rising every night. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-double-exposure",
+  "lemoSlug": "double-exposure",
+  "num": "66",
+  "name": "Double Exposure",
+  "nameCn": "双重曝光",
+  "category": "Film & Tape",
+  "engine": "canvas",
+  "mode": "cinematic",
+  "variant": "double",
+  "description": "Double Exposure — a Film & Tape look rendered in real time, built for brand and city films, documentary and series openings, music video intros.",
+  "uses": [
+   "Brand and city films",
+   "Documentary and series openings",
+   "Music video intros"
+  ],
+  "film": "Mountains and Seas",
+  "filmLine": "From the mountains to the sea as night falls: a stag, a wolf, an eagle, a salmon and a whale, each carrying its own place inside its silhouette, until the whale's harbour lands on the real shore.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#08090d",
+    "#28282a",
+    "#88857e"
+   ],
+   "accent": "#f6c453",
+   "glow": "#88857e",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Double Exposure visual style (Film & Tape) — Double Exposure — a Film & Tape look rendered in real time, built for brand and city films, documentary and series openings, music video intros. Visual direction inspired by the short film “Mountains and Seas”: From the mountains to the sea as night falls: a stag, a wolf, an eagle, a salmon and a whale, each carrying its own place inside its silhouette, until the whale's harbour lands on the real shore. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-dark-keynote",
+  "lemoSlug": "dark-keynote",
+  "num": "67",
+  "name": "Dark Tech Keynote",
+  "nameCn": "暗色科技发布",
+  "category": "Screens & Interfaces",
+  "engine": "canvas",
+  "mode": "type",
+  "variant": "keynote",
+  "description": "Dark Tech Keynote — a Screens & Interfaces look rendered in real time, built for product launches, saas, keynotes.",
+  "uses": [
+   "Product launches",
+   "SaaS",
+   "Keynotes"
+  ],
+  "film": "Room to Think",
+  "filmLine": "Launch film for Tidy, a fictional app: one buried cursor snaps hundreds of windows back into place.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#07070b",
+    "#0d0e14",
+    "#4d4e52"
+   ],
+   "accent": "#f6c453",
+   "glow": "#a6a6a8",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Dark Tech Keynote visual style (Screens & Interfaces) — Dark Tech Keynote — a Screens & Interfaces look rendered in real time, built for product launches, saas, keynotes. Visual direction inspired by the short film “Room to Think”: Launch film for Tidy, a fictional app: one buried cursor snaps hundreds of windows back into place. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-living-screencast",
+  "lemoSlug": "living-screencast",
+  "num": "68",
+  "name": "Mascot Screencast",
+  "nameCn": "像素小人录屏",
+  "category": "Screens & Interfaces",
+  "engine": "canvas",
+  "mode": "type",
+  "variant": "screencast",
+  "description": "Mascot Screencast — a Screens & Interfaces look rendered in real time, built for product tutorials, feature launches, onboarding.",
+  "uses": [
+   "Product tutorials",
+   "Feature launches",
+   "Onboarding"
+  ],
+  "film": "Clawd Moves In",
+  "filmLine": "Clawd hops out of the terminal into the Claude app and acts out plan mode and self-checks in one take.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#dbcbbb",
+    "#faf9f4",
+    "#fdfcfb"
+   ],
+   "accent": "#b45309",
+   "glow": "#d3a781",
+   "ink": "#12151f",
+   "paper": "#fdfcfb"
+  },
+  "promptFragment": "Mascot Screencast visual style (Screens & Interfaces) — Mascot Screencast — a Screens & Interfaces look rendered in real time, built for product tutorials, feature launches, onboarding. Visual direction inspired by the short film “Clawd Moves In”: Clawd hops out of the terminal into the Claude app and acts out plan mode and self-checks in one take. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-hologram-hud",
+  "lemoSlug": "hologram-hud",
+  "num": "69",
+  "name": "Sci-fi Hologram HUD",
+  "nameCn": "科幻全息界面",
+  "category": "Screens & Interfaces",
+  "engine": "canvas",
+  "mode": "crt",
+  "variant": "hud",
+  "description": "Sci-fi Hologram HUD — a Screens & Interfaces look rendered in real time, built for spec walkthroughs, launch videos, trade shows.",
+  "uses": [
+   "Spec walkthroughs",
+   "Launch videos",
+   "Trade shows"
+  ],
+  "film": "Volt · Spec Scan",
+  "filmLine": "An e-bike is scanned into a hologram; target boxes lock onto the battery, motor and brakes.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#010506",
+    "#071013",
+    "#3e7f88"
+   ],
+   "accent": "#95b9be",
+   "glow": "#64afe2",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Sci-fi Hologram HUD visual style (Screens & Interfaces) — Sci-fi Hologram HUD — a Screens & Interfaces look rendered in real time, built for spec walkthroughs, launch videos, trade shows. Visual direction inspired by the short film “Volt · Spec Scan”: An e-bike is scanned into a hologram; target boxes lock onto the battery, motor and brakes. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-desktop-flythrough",
+  "lemoSlug": "desktop-flythrough",
+  "num": "70",
+  "name": "Tabletop App Flythrough",
+  "nameCn": "桌面卡片穿梭",
+  "category": "Screens & Interfaces",
+  "engine": "canvas",
+  "mode": "crt",
+  "variant": "desktop",
+  "description": "Tabletop App Flythrough — a Screens & Interfaces look rendered in real time, built for app explainers, workflows, products.",
+  "uses": [
+   "App explainers",
+   "Workflows",
+   "Products"
+  ],
+  "film": "Before the Ding",
+  "filmLine": "A cat photo hops across app cards on a sunlit desk, from one phone to a friend's.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#b0a3a1",
+    "#d8d3da",
+    "#ece2e3"
+   ],
+   "accent": "#b45309",
+   "glow": "#cbb5a1",
+   "ink": "#12151f",
+   "paper": "#ece2e3"
+  },
+  "promptFragment": "Tabletop App Flythrough visual style (Screens & Interfaces) — Tabletop App Flythrough — a Screens & Interfaces look rendered in real time, built for app explainers, workflows, products. Visual direction inspired by the short film “Before the Ding”: A cat photo hops across app cards on a sunlit desk, from one phone to a friend's. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-spreadsheet",
+  "lemoSlug": "spreadsheet",
+  "num": "71",
+  "name": "Spreadsheet Film",
+  "nameCn": "表格动画",
+  "category": "Screens & Interfaces",
+  "engine": "canvas",
+  "mode": "crt",
+  "variant": "spreadsheet",
+  "description": "Spreadsheet Film — a Screens & Interfaces look rendered in real time, built for data literacy, finance & costs, analytics explainers.",
+  "uses": [
+   "Data literacy",
+   "Finance & costs",
+   "Analytics explainers"
+  ],
+  "film": "The Hidden Column",
+  "filmLine": "The total says treatment B; unhide the stone-size columns and A wins every group. Simpson's paradox told in one sheet, 1 cell = 1 patient.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#867171",
+    "#b3dcc7",
+    "#e9ecce"
+   ],
+   "accent": "#7a944d",
+   "glow": "#b8bf8e",
+   "ink": "#12151f",
+   "paper": "#e9ecce"
+  },
+  "promptFragment": "Spreadsheet Film visual style (Screens & Interfaces) — Spreadsheet Film — a Screens & Interfaces look rendered in real time, built for data literacy, finance & costs, analytics explainers. Visual direction inspired by the short film “The Hidden Column”: The total says treatment B; unhide the stone-size columns and A wins every group. Simpson's paradox told in one sheet, 1 cell = 1 patient. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-one-bit-dither",
+  "lemoSlug": "one-bit-dither",
+  "num": "72",
+  "name": "1-bit Dither",
+  "nameCn": "1-bit 点阵",
+  "category": "Screens & Interfaces",
+  "engine": "canvas",
+  "mode": "crt",
+  "variant": "dither",
+  "description": "1-bit Dither — a Screens & Interfaces look rendered in real time, built for history told through a chain of media, printing, scanning and signals, night scenes and space.",
+  "uses": [
+   "History told through a chain of media",
+   "Printing, scanning and signals",
+   "Night scenes and space"
+  ],
+  "film": "The Moon's Fax",
+  "filmLine": "February 1966: the first close-up of the Moon arrives at an English radio telescope as a newspaper fax, printed one line at a time in two inks, a day early and stretched too tall.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#010101",
+    "#10100e",
+    "#a09e88"
+   ],
+   "accent": "#f6c453",
+   "glow": "#a09e88",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "1-bit Dither visual style (Screens & Interfaces) — 1-bit Dither — a Screens & Interfaces look rendered in real time, built for history told through a chain of media, printing, scanning and signals, night scenes and space. Visual direction inspired by the short film “The Moon's Fax”: February 1966: the first close-up of the Moon arrives at an English radio telescope as a newspaper fax, printed one line at a time in two inks, a day early and stretched too tall. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-circuit-board",
+  "lemoSlug": "circuit-board",
+  "num": "73",
+  "name": "Circuit Board",
+  "nameCn": "电路板",
+  "category": "Light & Lines",
+  "engine": "canvas",
+  "mode": "blueprint",
+  "variant": "circuit",
+  "description": "Circuit Board — a Light & Lines look rendered in real time, built for energy, supply chains, devices.",
+  "uses": [
+   "Energy",
+   "Supply chains",
+   "Devices"
+  ],
+  "film": "Seven Milliseconds",
+  "filmLine": "Rivers become copper traces as current runs 2,080 km from a dam to a phone charger.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#153e2b",
+    "#296b49",
+    "#96ab94"
+   ],
+   "accent": "#89ae9b",
+   "glow": "#5eaad2",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Circuit Board visual style (Light & Lines) — Circuit Board — a Light & Lines look rendered in real time, built for energy, supply chains, devices. Visual direction inspired by the short film “Seven Milliseconds”: Rivers become copper traces as current runs 2,080 km from a dam to a phone charger. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-firefly-pointillism",
+  "lemoSlug": "firefly-pointillism",
+  "num": "74",
+  "name": "Firefly Pointillism",
+  "nameCn": "萤火光点",
+  "category": "Light & Lines",
+  "engine": "canvas",
+  "mode": "ink",
+  "variant": "firefly",
+  "description": "Firefly Pointillism — a Light & Lines look rendered in real time, built for picture-book stories, many becoming one, night and nature lyric.",
+  "uses": [
+   "Picture-book stories",
+   "Many becoming one",
+   "Night and nature lyric"
+  ],
+  "film": "Shine Back",
+  "filmLine": "A firefly's blink is a question: a girl gets her answer as a deer, loses every light in a storm, and asks the whole dark with the last one.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#050707",
+    "#0e100f",
+    "#5a5a4b"
+   ],
+   "accent": "#f6c453",
+   "glow": "#acaca5",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Firefly Pointillism visual style (Light & Lines) — Firefly Pointillism — a Light & Lines look rendered in real time, built for picture-book stories, many becoming one, night and nature lyric. Visual direction inspired by the short film “Shine Back”: A firefly's blink is a question: a girl gets her answer as a deer, loses every light in a storm, and asks the whole dark with the last one. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-flow-field",
+  "lemoSlug": "flow-field",
+  "num": "75",
+  "name": "Flow-field Wind Lines",
+  "nameCn": "流场风线",
+  "category": "Light & Lines",
+  "engine": "canvas",
+  "mode": "motion",
+  "variant": "flow",
+  "description": "Flow-field Wind Lines — a Light & Lines look rendered in real time, built for storms, monsoons and other weather, ocean currents and river floods, any flow measured against a threshold.",
+  "uses": [
+   "Storms, monsoons and other weather",
+   "Ocean currents and river floods",
+   "Any flow measured against a threshold"
+  ],
+  "film": "Typhoon Yagi over Qiongzhou",
+  "filmLine": "Thousands of ink wind lines, computed from the best track, draw Super Typhoon Yagi: the eye opening over the South China Sea, the landfall on Hainan, the spiral coming apart in Vietnam, and a whole week folded into one last line.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#a18e6e",
+    "#c7baa0",
+    "#e1d4b9"
+   ],
+   "accent": "#8c816e",
+   "glow": "#a18e6e",
+   "ink": "#12151f",
+   "paper": "#e1d4b9"
+  },
+  "promptFragment": "Flow-field Wind Lines visual style (Light & Lines) — Flow-field Wind Lines — a Light & Lines look rendered in real time, built for storms, monsoons and other weather, ocean currents and river floods, any flow measured against a threshold. Visual direction inspired by the short film “Typhoon Yagi over Qiongzhou”: Thousands of ink wind lines, computed from the best track, draw Super Typhoon Yagi: the eye opening over the South China Sea, the landfall on Hainan, the spiral coming apart in Vietnam, and a whole week folded into one last line. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-oscilloscope-math",
+  "lemoSlug": "oscilloscope-math",
+  "num": "76",
+  "name": "Oscilloscope Math",
+  "nameCn": "示波器数学",
+  "category": "Light & Lines",
+  "engine": "canvas",
+  "mode": "crt",
+  "variant": "scope",
+  "description": "Oscilloscope Math — a Light & Lines look rendered in real time, built for maths and physics lessons, signals and electronics, science explainers.",
+  "uses": [
+   "Maths and physics lessons",
+   "Signals and electronics",
+   "Science explainers"
+  ],
+  "film": "The Gibbs Phenomenon",
+  "filmLine": "How do you roll a square out of circles? Spinning circles stack into a square wave, until a dive into one corner finds the 9% spike that never goes away.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#000302",
+    "#020c04",
+    "#15311e"
+   ],
+   "accent": "#f6c453",
+   "glow": "#fadfa0",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Oscilloscope Math visual style (Light & Lines) — Oscilloscope Math — a Light & Lines look rendered in real time, built for maths and physics lessons, signals and electronics, science explainers. Visual direction inspired by the short film “The Gibbs Phenomenon”: How do you roll a square out of circles? Spinning circles stack into a square wave, until a dive into one corner finds the 9% spike that never goes away. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-neon-tubes",
+  "lemoSlug": "neon-tubes",
+  "num": "77",
+  "name": "Neon Tubes",
+  "nameCn": "霓虹灯管",
+  "category": "Light & Lines",
+  "engine": "canvas",
+  "mode": "motion",
+  "variant": "neon",
+  "description": "Neon Tubes — a Light & Lines look rendered in real time, built for shop openings and mascot stories, nightlife and city-pop music videos, city and festival night idents.",
+  "uses": [
+   "Shop openings and mascot stories",
+   "Nightlife and city-pop music videos",
+   "City and festival night idents"
+  ],
+  "film": "Midnight Snack",
+  "filmLine": "A neon cat goes out for the goldfish on the sign at the end of the street, cracks its bowl, and runs the fading fish home through the rain to the goblet on its own sign.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#020303",
+    "#1f2524",
+    "#6b8f8a"
+   ],
+   "accent": "#f6c453",
+   "glow": "#6b8f8a",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Neon Tubes visual style (Light & Lines) — Neon Tubes — a Light & Lines look rendered in real time, built for shop openings and mascot stories, nightlife and city-pop music videos, city and festival night idents. Visual direction inspired by the short film “Midnight Snack”: A neon cat goes out for the goldfish on the sign at the end of the street, cracks its bowl, and runs the fading fish home through the rain to the goblet on its own sign. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-brick-toy",
+  "lemoSlug": "brick-toy",
+  "num": "78",
+  "name": "Brick Toy",
+  "nameCn": "积木玩具",
+  "category": "3D & Miniature",
+  "engine": "webgl",
+  "mode": null,
+  "variant": null,
+  "description": "Brick Toy — a 3D & Miniature look rendered in real time, built for toys & kids, product builds, space.",
+  "uses": [
+   "Toys & kids",
+   "Product builds",
+   "Space"
+  ],
+  "film": "Rocket from Spare Parts",
+  "filmLine": "A brick astronaut builds a rocket from spare parts and flies to a brick moon.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#424034",
+    "#a3a4a2",
+    "#e1e0de"
+   ],
+   "accent": "#9e4031",
+   "glow": "#c2b095",
+   "ink": "#12151f",
+   "paper": "#e1e0de"
+  },
+  "promptFragment": "Brick Toy visual style (3D & Miniature) — Brick Toy — a 3D & Miniature look rendered in real time, built for toys & kids, product builds, space. Visual direction inspired by the short film “Rocket from Spare Parts”: A brick astronaut builds a rocket from spare parts and flies to a brick moon. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-paper-popup",
+  "lemoSlug": "paper-popup",
+  "num": "79",
+  "name": "Paper Pop-up Book",
+  "nameCn": "纸片立体书",
+  "category": "3D & Miniature",
+  "engine": "webgl",
+  "mode": null,
+  "variant": null,
+  "description": "Paper Pop-up Book — a 3D & Miniature look rendered in real time, built for children's books, game trailers, story films.",
+  "uses": [
+   "Children's books",
+   "Game trailers",
+   "Story films"
+  ],
+  "film": "Pip's Paper Adventure",
+  "filmLine": "A pop-up book opens on a desk; a sprite named Pip adventures through paper worlds and jumps out into ours.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#98693b",
+    "#a8ca6f",
+    "#ebe6c2"
+   ],
+   "accent": "#6d8348",
+   "glow": "#b3b380",
+   "ink": "#12151f",
+   "paper": "#ebe6c2"
+  },
+  "promptFragment": "Paper Pop-up Book visual style (3D & Miniature) — Paper Pop-up Book — a 3D & Miniature look rendered in real time, built for children's books, game trailers, story films. Visual direction inspired by the short film “Pip's Paper Adventure”: A pop-up book opens on a desk; a sprite named Pip adventures through paper worlds and jumps out into ours. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-tilt-shift",
+  "lemoSlug": "tilt-shift",
+  "num": "80",
+  "name": "Tilt-Shift Miniature",
+  "nameCn": "移轴微缩",
+  "category": "3D & Miniature",
+  "engine": "webgl",
+  "mode": null,
+  "variant": null,
+  "description": "Tilt-Shift Miniature — a 3D & Miniature look rendered in real time, built for city promos, real estate, transport.",
+  "uses": [
+   "City promos",
+   "Real estate",
+   "Transport"
+  ],
+  "film": "Toy Town Rush Hour",
+  "filmLine": "Morning rush hour in a town that looks like a model: traffic, trains and tiny people.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#251d38",
+    "#3b5067",
+    "#986e5c"
+   ],
+   "accent": "#986e5c",
+   "glow": "#aab2be",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Tilt-Shift Miniature visual style (3D & Miniature) — Tilt-Shift Miniature — a 3D & Miniature look rendered in real time, built for city promos, real estate, transport. Visual direction inspired by the short film “Toy Town Rush Hour”: Morning rush hour in a town that looks like a model: traffic, trains and tiny people. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-lowpoly-island",
+  "lemoSlug": "lowpoly-island",
+  "num": "81",
+  "name": "Low-poly Isometric Island",
+  "nameCn": "低多边形等距",
+  "category": "3D & Miniature",
+  "engine": "webgl",
+  "mode": null,
+  "variant": null,
+  "description": "Low-poly Isometric Island — a 3D & Miniature look rendered in real time, built for game trailers, world building, calm content.",
+  "uses": [
+   "Game trailers",
+   "World building",
+   "Calm content"
+  ],
+  "film": "The Island That Grew",
+  "filmLine": "An island and its village grow tile by tile from an empty sea, each tile a note, into a starry night.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#020d33",
+    "#181857",
+    "#71625c"
+   ],
+   "accent": "#f6c453",
+   "glow": "#b8b0ae",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Low-poly Isometric Island visual style (3D & Miniature) — Low-poly Isometric Island — a 3D & Miniature look rendered in real time, built for game trailers, world building, calm content. Visual direction inspired by the short film “The Island That Grew”: An island and its village grow tile by tile from an empty sea, each tile a note, into a starry night. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-glass-product",
+  "lemoSlug": "glass-product",
+  "num": "82",
+  "name": "Glass Product Render",
+  "nameCn": "玻璃质感产品",
+  "category": "3D & Miniature",
+  "engine": "webgl",
+  "mode": null,
+  "variant": null,
+  "description": "Glass Product Render — a 3D & Miniature look rendered in real time, built for product launches, consumer tech, beauty.",
+  "uses": [
+   "Product launches",
+   "Consumer tech",
+   "Beauty"
+  ],
+  "film": "Aura — Hear the Light",
+  "filmLine": "Unboxing and close-ups of Aura, fictional glass earbuds, in strip-light sweeps and caustics.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#000101",
+    "#04070e",
+    "#414a56"
+   ],
+   "accent": "#f6c453",
+   "glow": "#a0a4aa",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Glass Product Render visual style (3D & Miniature) — Glass Product Render — a 3D & Miniature look rendered in real time, built for product launches, consumer tech, beauty. Visual direction inspired by the short film “Aura — Hear the Light”: Unboxing and close-ups of Aura, fictional glass earbuds, in strip-light sweeps and caustics. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-memphis-diorama",
+  "lemoSlug": "memphis-diorama",
+  "num": "83",
+  "name": "Memphis Diorama",
+  "nameCn": "孟菲斯微缩景观",
+  "category": "3D & Miniature",
+  "engine": "webgl",
+  "mode": null,
+  "variant": null,
+  "description": "Memphis Diorama — a 3D & Miniature look rendered in real time, built for web heroes, ambient loops, seasons.",
+  "uses": [
+   "Web heroes",
+   "Ambient loops",
+   "Seasons"
+  ],
+  "film": "Four Seasons in Pomelo Town",
+  "filmLine": "One river bend, four seasons, one take; each turns when the big tree squats and springs back.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#b79d83",
+    "#fffcf4",
+    "#fffef6"
+   ],
+   "accent": "#858a69",
+   "glow": "#cecebc",
+   "ink": "#12151f",
+   "paper": "#fffef6"
+  },
+  "promptFragment": "Memphis Diorama visual style (3D & Miniature) — Memphis Diorama — a 3D & Miniature look rendered in real time, built for web heroes, ambient loops, seasons. Visual direction inspired by the short film “Four Seasons in Pomelo Town”: One river bend, four seasons, one take; each turns when the big tree squats and springs back. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-isometric-picture-book",
+  "lemoSlug": "isometric-picture-book",
+  "num": "84",
+  "name": "Isometric People Scene",
+  "nameCn": "等距小人场景",
+  "category": "3D & Miniature",
+  "engine": "webgl",
+  "mode": null,
+  "variant": null,
+  "description": "Isometric People Scene — a 3D & Miniature look rendered in real time, built for everyday rules, queues, comparisons.",
+  "uses": [
+   "Everyday rules",
+   "Queues",
+   "Comparisons"
+  ],
+  "film": "Seventy-Two Seats",
+  "filmLine": "Travellers board an isometric plane, and the order shows why one way is nearly twice as fast.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#9fa491",
+    "#e8e4d8",
+    "#f8f3e7"
+   ],
+   "accent": "#b45309",
+   "glow": "#ddb38e",
+   "ink": "#12151f",
+   "paper": "#f8f3e7"
+  },
+  "promptFragment": "Isometric People Scene visual style (3D & Miniature) — Isometric People Scene — a 3D & Miniature look rendered in real time, built for everyday rules, queues, comparisons. Visual direction inspired by the short film “Seventy-Two Seats”: Travellers board an isometric plane, and the order shows why one way is nearly twice as fast. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-crayon-world",
+  "lemoSlug": "crayon-world",
+  "num": "85",
+  "name": "Crayon World 3D",
+  "nameCn": "蜡笔立体世界",
+  "category": "3D & Miniature",
+  "engine": "canvas",
+  "mode": "ink",
+  "variant": "crayonworld",
+  "description": "Crayon World 3D — a 3D & Miniature look rendered in real time, built for short stories, tributes, journeys.",
+  "uses": [
+   "Short stories",
+   "Tributes",
+   "Journeys"
+  ],
+  "film": "The Butterfly",
+  "filmLine": "A first-person flight over a crayon village to one flower in an old man's garden; then his eyes, and what he says.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#916054",
+    "#97ab94",
+    "#dcdac9"
+   ],
+   "accent": "#916054",
+   "glow": "#bea99a",
+   "ink": "#12151f",
+   "paper": "#dcdac9"
+  },
+  "promptFragment": "Crayon World 3D visual style (3D & Miniature) — Crayon World 3D — a 3D & Miniature look rendered in real time, built for short stories, tributes, journeys. Visual direction inspired by the short film “The Butterfly”: A first-person flight over a crayon village to one flower in an old man's garden; then his eyes, and what he says. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-satellite-briefing",
+  "lemoSlug": "satellite-briefing",
+  "num": "86",
+  "name": "Satellite Briefing",
+  "nameCn": "卫星简报",
+  "category": "Instruments & Evidence",
+  "engine": "canvas",
+  "mode": "blueprint",
+  "variant": "satellite",
+  "description": "Satellite Briefing — a Instruments & Evidence look rendered in real time, built for climate, news explainers, geography.",
+  "uses": [
+   "Climate",
+   "News explainers",
+   "Geography"
+  ],
+  "film": "The Map Still Says Sea",
+  "filmLine": "A satellite follows the map to the Aral Sea and finds a desert; only the part someone dammed came back.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#00010a",
+    "#020404",
+    "#5e5345"
+   ],
+   "accent": "#f6c453",
+   "glow": "#aea9a2",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Satellite Briefing visual style (Instruments & Evidence) — Satellite Briefing — a Instruments & Evidence look rendered in real time, built for climate, news explainers, geography. Visual direction inspired by the short film “The Map Still Says Sea”: A satellite follows the map to the Aral Sea and finds a desert; only the part someone dammed came back. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-briefing-board",
+  "lemoSlug": "briefing-board",
+  "num": "87",
+  "name": "Engineering Briefing Board",
+  "nameCn": "工程简报板",
+  "category": "Instruments & Evidence",
+  "engine": "canvas",
+  "mode": "blueprint",
+  "variant": "briefing",
+  "description": "Engineering Briefing Board — a Instruments & Evidence look rendered in real time, built for engineering, option comparisons, briefings.",
+  "uses": [
+   "Engineering",
+   "Option comparisons",
+   "Briefings"
+  ],
+  "film": "The Ship Decides",
+  "filmLine": "Four bridge types are tested on one briefing wall, and the ship that must pass under picks the winner.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#84817c",
+    "#d5d0c7",
+    "#efebe1"
+   ],
+   "accent": "#b45309",
+   "glow": "#d7ae8b",
+   "ink": "#12151f",
+   "paper": "#efebe1"
+  },
+  "promptFragment": "Engineering Briefing Board visual style (Instruments & Evidence) — Engineering Briefing Board — a Instruments & Evidence look rendered in real time, built for engineering, option comparisons, briefings. Visual direction inspired by the short film “The Ship Decides”: Four bridge types are tested on one briefing wall, and the ship that must pass under picks the winner. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-lidar-survey",
+  "lemoSlug": "lidar-survey",
+  "num": "88",
+  "name": "LiDAR Survey",
+  "nameCn": "点云测绘",
+  "category": "Instruments & Evidence",
+  "engine": "canvas",
+  "mode": "crt",
+  "variant": "scan",
+  "description": "LiDAR Survey — a Instruments & Evidence look rendered in real time, built for heritage, environment, site surveys.",
+  "uses": [
+   "Heritage",
+   "Environment",
+   "Site surveys"
+  ],
+  "film": "The Fields Under the Forest",
+  "filmLine": "A laser survey strips the canopy off a Connecticut forest and finds 3.4 km of old farm walls.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#0b0f11",
+    "#2c3732",
+    "#819289"
+   ],
+   "accent": "#f6c453",
+   "glow": "#819289",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "LiDAR Survey visual style (Instruments & Evidence) — LiDAR Survey — a Instruments & Evidence look rendered in real time, built for heritage, environment, site surveys. Visual direction inspired by the short film “The Fields Under the Forest”: A laser survey strips the canopy off a Connecticut forest and finds 3.4 km of old farm walls. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-microscope",
+  "lemoSlug": "microscope",
+  "num": "89",
+  "name": "Under the Microscope",
+  "nameCn": "显微镜下",
+  "category": "Instruments & Evidence",
+  "engine": "canvas",
+  "mode": "blueprint",
+  "variant": "lens",
+  "description": "Under the Microscope — a Instruments & Evidence look rendered in real time, built for biomedicine, materials science, skincare science.",
+  "uses": [
+   "Biomedicine",
+   "Materials science",
+   "Skincare science"
+  ],
+  "film": "Measured Blue",
+  "filmLine": "One continuous move from a liver slide to a single nucleus; two circles, counted pixel by pixel, differ 2.4 times in blue.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#644558",
+    "#e3e1dc",
+    "#f4f1ec"
+   ],
+   "accent": "#b45309",
+   "glow": "#dab291",
+   "ink": "#12151f",
+   "paper": "#f4f1ec"
+  },
+  "promptFragment": "Under the Microscope visual style (Instruments & Evidence) — Under the Microscope — a Instruments & Evidence look rendered in real time, built for biomedicine, materials science, skincare science. Visual direction inspired by the short film “Measured Blue”: One continuous move from a liver slide to a single nucleus; two circles, counted pixel by pixel, differ 2.4 times in blue. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-archive-lighttable",
+  "lemoSlug": "archive-lighttable",
+  "num": "90",
+  "name": "Archive Light Table",
+  "nameCn": "档案看片台",
+  "category": "Instruments & Evidence",
+  "engine": "canvas",
+  "mode": "crt",
+  "variant": "lighttable",
+  "description": "Archive Light Table — a Instruments & Evidence look rendered in real time, built for brand history, archive stories, museums.",
+  "uses": [
+   "Brand history",
+   "Archive stories",
+   "Museums"
+  ],
+  "film": "Two Seconds Short",
+  "filmLine": "The telegram said 57 seconds; under a loupe, the Wrights' glass negatives and the archive say 59.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#6e6d6a",
+    "#a9a8a4",
+    "#c5c4c0"
+   ],
+   "accent": "#b45309",
+   "glow": "#c5c4c0",
+   "ink": "#12151f",
+   "paper": "#c5c4c0"
+  },
+  "promptFragment": "Archive Light Table visual style (Instruments & Evidence) — Archive Light Table — a Instruments & Evidence look rendered in real time, built for brand history, archive stories, museums. Visual direction inspired by the short film “Two Seconds Short”: The telegram said 57 seconds; under a loupe, the Wrights' glass negatives and the archive say 59. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-security-xray",
+  "lemoSlug": "security-xray",
+  "num": "91",
+  "name": "Security X-ray",
+  "nameCn": "安检 X 光",
+  "category": "Instruments & Evidence",
+  "engine": "canvas",
+  "mode": "crt",
+  "variant": "xray",
+  "description": "Security X-ray — a Instruments & Evidence look rendered in real time, built for airport and customs screening, parcel and cargo inspection, product internals.",
+  "uses": [
+   "Airport and customs screening",
+   "Parcel and cargo inspection",
+   "Product internals"
+  ],
+  "film": "Night Shift at Lane 3",
+  "filmLine": "One night at an airport screening console: a power bank, a bottle of water, and six live crabs that move in the CT.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#030812",
+    "#151f28",
+    "#6d7262"
+   ],
+   "accent": "#f6c453",
+   "glow": "#b6b8b0",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Security X-ray visual style (Instruments & Evidence) — Security X-ray — a Instruments & Evidence look rendered in real time, built for airport and customs screening, parcel and cargo inspection, product internals. Visual direction inspired by the short film “Night Shift at Lane 3”: One night at an airport screening console: a power bank, a bottle of water, and six live crabs that move in the CT. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-dark-documentary",
+  "lemoSlug": "dark-documentary",
+  "num": "92",
+  "name": "Radar Sweep Documentary",
+  "nameCn": "雷达扫描纪录片",
+  "category": "Instruments & Evidence",
+  "engine": "canvas",
+  "mode": "doc",
+  "variant": "dark",
+  "description": "Radar Sweep Documentary — a Instruments & Evidence look rendered in real time, built for history of science and engineering, archaeology, sites and reconstructions, astronomy, deep space and survey.",
+  "uses": [
+   "History of science and engineering",
+   "Archaeology, sites and reconstructions",
+   "Astronomy, deep space and survey"
+  ],
+  "film": "Catching the Moon",
+  "filmLine": "A storm at Parkes, 21 July 1969: a 64-metre dish tipped to its limit holds on and catches the moonwalk for the world.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#020203",
+    "#08080a",
+    "#252423"
+   ],
+   "accent": "#f6c453",
+   "glow": "#fadfa0",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Radar Sweep Documentary visual style (Instruments & Evidence) — Radar Sweep Documentary — a Instruments & Evidence look rendered in real time, built for history of science and engineering, archaeology, sites and reconstructions, astronomy, deep space and survey. Visual direction inspired by the short film “Catching the Moon”: A storm at Parkes, 21 July 1969: a 64-metre dish tipped to its limit holds on and catches the moonwalk for the world. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-thermal-camera",
+  "lemoSlug": "thermal-camera",
+  "num": "93",
+  "name": "Thermal Camera",
+  "nameCn": "热成像",
+  "category": "Instruments & Evidence",
+  "engine": "canvas",
+  "mode": "crt",
+  "variant": "thermal",
+  "description": "Thermal Camera — a Instruments & Evidence look rendered in real time, built for building and energy inspection, wildlife at night, machines and electrics.",
+  "uses": [
+   "Building and energy inspection",
+   "Wildlife at night",
+   "Machines and electrics"
+  ],
+  "film": "A Building on a Winter Night",
+  "filmLine": "A thermal camera circles an old apartment block on a snowy night: a leaking window, pipes inside the walls, a cat asleep on a warm bonnet, and the same block a year after its retrofit.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#020206",
+    "#510987",
+    "#7d5c4a"
+   ],
+   "accent": "#b8a59b",
+   "glow": "#73a6d2",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Thermal Camera visual style (Instruments & Evidence) — Thermal Camera — a Instruments & Evidence look rendered in real time, built for building and energy inspection, wildlife at night, machines and electrics. Visual direction inspired by the short film “A Building on a Winter Night”: A thermal camera circles an old apartment block on a snowy night: a leaking window, pipes inside the walls, a cat asleep on a warm bonnet, and the same block a year after its retrofit. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-dataviz",
+  "lemoSlug": "dataviz",
+  "num": "94",
+  "name": "Data Storytelling",
+  "nameCn": "数据叙事",
+  "category": "Data & Maps",
+  "engine": "canvas",
+  "mode": "motion",
+  "variant": "dataviz",
+  "description": "Data Storytelling — a Data & Maps look rendered in real time, built for data journalism, reports, climate & science.",
+  "uses": [
+   "Data journalism",
+   "Reports",
+   "Climate & science"
+  ],
+  "film": "A Hundred Summers",
+  "filmLine": "A hundred years of summer temperatures, where the chart itself tells the story.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#e0dcd6",
+    "#f5f2eb",
+    "#f7f4ed"
+   ],
+   "accent": "#b45309",
+   "glow": "#dcb492",
+   "ink": "#12151f",
+   "paper": "#f7f4ed"
+  },
+  "promptFragment": "Data Storytelling visual style (Data & Maps) — Data Storytelling — a Data & Maps look rendered in real time, built for data journalism, reports, climate & science. Visual direction inspired by the short film “A Hundred Summers”: A hundred years of summer temperatures, where the chart itself tells the story. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-white-model",
+  "lemoSlug": "white-model",
+  "num": "95",
+  "name": "Projection-Mapped Model",
+  "nameCn": "白模投影",
+  "category": "Data & Maps",
+  "engine": "canvas",
+  "mode": "blueprint",
+  "variant": "model",
+  "description": "Projection-Mapped Model — a Data & Maps look rendered in real time, built for urban planning, exhibitions, city data.",
+  "uses": [
+   "Urban planning",
+   "Exhibitions",
+   "City data"
+  ],
+  "film": "How a Flattened City Grew Back",
+  "filmLine": "A projector paints Rotterdam's white model layer by layer, from the 1940 gap to today's towers.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#0b0d11",
+    "#6b6568",
+    "#bca899"
+   ],
+   "accent": "#f6c453",
+   "glow": "#bca899",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "Projection-Mapped Model visual style (Data & Maps) — Projection-Mapped Model — a Data & Maps look rendered in real time, built for urban planning, exhibitions, city data. Visual direction inspired by the short film “How a Flattened City Grew Back”: A projector paints Rotterdam's white model layer by layer, from the 1940 gap to today's towers. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-data-physical",
+  "lemoSlug": "data-physical",
+  "num": "96",
+  "name": "Data Physicalization",
+  "nameCn": "数据实物化",
+  "category": "Data & Maps",
+  "engine": "canvas",
+  "mode": "motion",
+  "variant": "data",
+  "description": "Data Physicalization — a Data & Maps look rendered in real time, built for annual reports, investor decks, energy data.",
+  "uses": [
+   "Annual reports",
+   "Investor decks",
+   "Energy data"
+  ],
+  "film": "Two Spirals",
+  "filmLine": "Twelve years of wind and solar stacked as real plates, spiralling round a walnut dial until solar overtakes.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#533e2b",
+    "#dacdbc",
+    "#eadbcb"
+   ],
+   "accent": "#6d583f",
+   "glow": "#b8a793",
+   "ink": "#12151f",
+   "paper": "#eadbcb"
+  },
+  "promptFragment": "Data Physicalization visual style (Data & Maps) — Data Physicalization — a Data & Maps look rendered in real time, built for annual reports, investor decks, energy data. Visual direction inspired by the short film “Two Spirals”: Twelve years of wind and solar stacked as real plates, spiralling round a walnut dial until solar overtakes. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-transit-map",
+  "lemoSlug": "transit-map",
+  "num": "97",
+  "name": "Transit Map",
+  "nameCn": "地铁线路图",
+  "category": "Data & Maps",
+  "engine": "canvas",
+  "mode": "blueprint",
+  "variant": "transit",
+  "description": "Transit Map — a Data & Maps look rendered in real time, built for transport, growth over time, networks.",
+  "uses": [
+   "Transport",
+   "Growth over time",
+   "Networks"
+  ],
+  "film": "6 Kilometres",
+  "filmLine": "A printed metro map grows from one 6 km line in 1993 to 21 lines and 906 km.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#181817",
+    "#c0c9c9",
+    "#edeae1"
+   ],
+   "accent": "#b45309",
+   "glow": "#d6ae8b",
+   "ink": "#12151f",
+   "paper": "#edeae1"
+  },
+  "promptFragment": "Transit Map visual style (Data & Maps) — Transit Map — a Data & Maps look rendered in real time, built for transport, growth over time, networks. Visual direction inspired by the short film “6 Kilometres”: A printed metro map grows from one 6 km line in 1993 to 21 lines and 906 km. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-map-explainer",
+  "lemoSlug": "map-explainer",
+  "num": "98",
+  "name": "3D Map Explainer",
+  "nameCn": "立体地图解说",
+  "category": "Data & Maps",
+  "engine": "canvas",
+  "mode": "blueprint",
+  "variant": "map",
+  "description": "3D Map Explainer — a Data & Maps look rendered in real time, built for news and geopolitics, energy, trade and shipping, rivers, borders and terrain.",
+  "uses": [
+   "News and geopolitics",
+   "Energy, trade and shipping",
+   "Rivers, borders and terrain"
+  ],
+  "film": "Strait of Hormuz",
+  "filmLine": "From the globe down into the strait a fifth of the world's oil squeezes through: two lanes, a cut through the sea floor, and pipelines that can carry only a fraction of it around.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#161c1f",
+    "#57543f",
+    "#bcab7f"
+   ],
+   "accent": "#bcab7f",
+   "glow": "#75a9c5",
+   "ink": "#ffffff",
+   "paper": "#f3ede1"
+  },
+  "promptFragment": "3D Map Explainer visual style (Data & Maps) — 3D Map Explainer — a Data & Maps look rendered in real time, built for news and geopolitics, energy, trade and shipping, rivers, borders and terrain. Visual direction inspired by the short film “Strait of Hormuz”: From the globe down into the strait a fifth of the world's oil squeezes through: two lanes, a cut through the sea floor, and pipelines that can carry only a fraction of it around. Render entirely in code, no stock footage, no text watermarks."
+ },
+ {
+  "id": "lemo-pip-simulation",
+  "lemoSlug": "pip-simulation",
+  "num": "99",
+  "name": "Blob Simulation",
+  "nameCn": "小人模拟实验",
+  "category": "Data & Maps",
+  "engine": "canvas",
+  "mode": "crt",
+  "variant": "pip",
+  "description": "Blob Simulation — a Data & Maps look rendered in real time, built for evolution and natural selection, game theory and agent-based models, epidemics, queues and markets.",
+  "uses": [
+   "Evolution and natural selection",
+   "Game theory and agent-based models",
+   "Epidemics, queues and markets"
+  ],
+  "film": "Is Faster Better?",
+  "filmLine": "160 flocked Pips race for beans: the fast ones eat first and run dry first, and after 20 generations the board turns blue.",
+  "lemo": true,
+  "aspects": [
+   "16:9",
+   "9:16",
+   "1:1"
+  ],
+  "palette": {
+   "sky": [
+    "#a59fc7",
+    "#f5ebdc",
+    "#f6edde"
+   ],
+   "accent": "#b45309",
+   "glow": "#dbaf87",
+   "ink": "#12151f",
+   "paper": "#f6edde"
+  },
+  "promptFragment": "Blob Simulation visual style (Data & Maps) — Blob Simulation — a Data & Maps look rendered in real time, built for evolution and natural selection, game theory and agent-based models, epidemics, queues and markets. Visual direction inspired by the short film “Is Faster Better?”: 160 flocked Pips race for beans: the fast ones eat first and run dry first, and after 20 generations the board turns blue. Render entirely in code, no stock footage, no text watermarks."
+ }
+]

@@ -1,0 +1,30 @@
+{
+  "name": "alavudin-lamp-era",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ALAVUDIN LAMP ERA — AI video creation studio (real generation pipeline, no mockups).",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "build": "vite build --config client/vite.config.mjs",
+    "dev": "node scripts/dev.mjs",
+    "check": "node scripts/check.mjs",
+    "verify": "node scripts/verify.mjs",
+    "test:integrations": "node scripts/e2e-integrations.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "playwright-core": "^1.49.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.7"
+  }
+}
