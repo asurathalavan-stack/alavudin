@@ -21,6 +21,13 @@ export default function WhiteboardPage() {
             </a>
           </div>
         </div>
+        <div className="wb-hero-banner">
+          <img
+            src="/images/whiteboard-hand-hero.svg"
+            alt="WHITEBOARD ANIMATION — hand holding a marker drawing hand-drawn illustrations"
+            loading="eager"
+          />
+        </div>
         <div className="wb-showcase">
           <img
             src="/whiteboard-showcase.svg"
