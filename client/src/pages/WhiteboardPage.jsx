@@ -13,9 +13,28 @@ export default function WhiteboardPage() {
             </p>
           </div>
           <div className="row tight">
+            <a className="btn btn-sm" href="/video-studio.html" target="_blank" rel="noreferrer">
+              Video Studio
+            </a>
             <a className="btn btn-primary btn-sm" href="/whiteboard-animator.html" target="_blank" rel="noreferrer">
               ↗ Open Fullscreen Tab
             </a>
+          </div>
+        </div>
+        <div className="wb-showcase">
+          <img
+            src="/whiteboard-showcase.svg"
+            alt="வெண்பலகை விளக்கம்: புவி வெப்பமடைதல் — hand-drawn whiteboard animation"
+            loading="eager"
+          />
+          <div className="wb-showcase-copy">
+            <span className="eyebrow">Whiteboard Skill Showcase</span>
+            <h2>புவி வெப்பமடைதல்</h2>
+            <p className="sub small">
+              Hand-drawn SVG illustration with stroke-reveal animation — draw the subject first, then
+              connect with arrows and reveal the label. Paper #FAF9F6 · ink #202124 · blue #2463EB · red #E44B45.
+            </p>
+            <a className="btn btn-sm" href="/whiteboard-showcase.svg" target="_blank" rel="noreferrer">Open SVG ↗</a>
           </div>
         </div>
         <div className="wb-embed-wrap">

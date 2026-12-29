@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="வெண்பலகை விளக்கம்: புவி வெப்பமடைதல்">
+  <title>புவி வெப்பமடைதல் — Whiteboard Animation</title>
+  <defs>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="1.15" fill="#bfc6bf" opacity=".55"/>
+    </pattern>
+    <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.8" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <clipPath id="earthClip"><circle cx="395" cy="335" r="142"/></clipPath>
+    <mask id="textMask" maskUnits="userSpaceOnUse" x="200" y="590" width="880" height="120">
+      <rect x="200" y="590" width="0" height="120" fill="#fff">
+        <animate attributeName="width" from="0" to="880" dur="1.3s" begin="5.1s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1" keyTimes="0;1"/>
+      </rect>
+    </mask>
+    <style>
+      .draw{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw var(--dur,.8s) cubic-bezier(.55,.05,.35,1) var(--delay,0s) forwards}
+      .fade{opacity:0;animation:fade .45s ease var(--delay,0s) forwards}
+      @keyframes draw{to{stroke-dashoffset:0}}
+      @keyframes fade{to{opacity:1}}
+      .mercury{transform-box:fill-box;transform-origin:center bottom;transform:scaleY(.06);animation:rise 1.5s cubic-bezier(.2,.75,.2,1) 3.25s forwards}
+      @keyframes rise{to{transform:scaleY(1)}}
+      .heat{animation:heatPulse 1.8s ease-in-out infinite alternate}
+      @keyframes heatPulse{from{transform:translateX(0)}to{transform:translateX(10px)}}
+      .rays{transform-origin:885px 165px;animation:spin 26s linear infinite}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      .nib{opacity:0;animation:nibShow 1.5s linear .1s forwards}
+      @keyframes nibShow{0%{opacity:0}8%{opacity:1}88%{opacity:1}100%{opacity:0}}
+      @media (prefers-reduced-motion: reduce){
+        *{animation:none!important}
+        .draw{stroke-dashoffset:0}
+        .fade{opacity:1}
+        .mercury{transform:none}
+      }
+    </style>
+  </defs>
+
+  <!-- paper -->
+  <rect width="1280" height="720" fill="#FAF9F6"/>
+  <rect width="1280" height="720" fill="url(#dots)"/>
+
+  <!-- scene label -->
+  <g filter="url(#rough)">
+    <rect x="86" y="68" width="52" height="5" rx="2.5" fill="#2463EB"/>
+  </g>
+  <text x="152" y="80" font-family="'Noto Sans Tamil','Nirmala UI',Latha,Arial,sans-serif" font-size="23" font-weight="600" fill="#2463EB">காட்சி 01</text>
+
+  <!-- EARTH -->
+  <g filter="url(#rough)">
+    <circle cx="395" cy="335" r="142" fill="#F1F6FC" opacity="0" class="fade" style="--delay:1.05s"/>
+    <g clip-path="url(#earthClip)">
+      <g fill="#2463EB" fill-opacity=".2" stroke="#202124" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+        <path pathLength="1" class="draw" style="--delay:1.15s;--dur:.55s" d="M 300 264 C 323 253 342 270 335 295 C 330 314 314 323 320 345 C 329 371 314 393 295 382 C 277 371 286 345 277 327 C 268 306 280 278 300 264 Z"/>
+        <path pathLength="1" class="draw" style="--delay:1.45s;--dur:.55s" d="M 414 252 C 448 248 469 274 466 302 C 463 331 442 344 445 371 C 448 396 423 412 404 396 C 386 381 396 354 384 338 C 371 319 381 289 397 277 C 404 267 405 256 414 252 Z"/>
+        <path pathLength="1" class="draw" style="--delay:1.8s;--dur:.45s" d="M 352 242 C 374 232 402 238 426 248 C 414 259 390 260 370 254 C 361 251 355 248 352 242 Z"/>
+        <path pathLength="1" class="draw" style="--delay:2.05s;--dur:.35s" d="M 436 414 C 450 410 459 423 451 434 C 440 443 427 433 430 422 Z"/>
+      </g>
+      <!-- fills revealed after outlines -->
+      <g fill="#2463EB" fill-opacity=".22" stroke="none">
+        <path d="M 300 264 C 323 253 342 270 335 295 C 330 314 314 323 320 345 C 329 371 314 393 295 382 C 277 371 286 345 277 327 C 268 306 280 278 300 264 Z" opacity="0" class="fade" style="--delay:1.7s"/>
+        <path d="M 414 252 C 448 248 469 274 466 302 C 463 331 442 344 445 371 C 448 396 423 412 404 396 C 386 381 396 354 384 338 C 371 319 381 289 397 277 C 404 267 405 256 414 252 Z" opacity="0" class="fade" style="--delay:2.0s"/>
+        <path d="M 352 242 C 374 232 402 238 426 248 C 414 259 390 260 370 254 C 361 251 355 248 352 242 Z" opacity="0" class="fade" style="--delay:2.25s"/>
+        <path d="M 436 414 C 450 410 459 423 451 434 C 440 443 427 433 430 422 Z" opacity="0" class="fade" style="--delay:2.4s"/>
+      </g>
+      <!-- hand-drawn shading hatches inside earth -->
+      <g stroke="#202124" stroke-width="3" stroke-linecap="round" opacity=".35">
+        <path pathLength="1" class="draw" style="--delay:2.2s;--dur:.35s" d="M 352 400 l 18 -10 M 366 410 l 18 -10 M 380 420 l 16 -9"/>
+      </g>
+    </g>
+    <path pathLength="1" class="draw" style="--delay:.15s;--dur:1.05s" d="M 395 193 A 142 142 0 1 1 394.9 193" stroke="#202124" stroke-width="7.5"/>
+  </g>
+
+  <!-- marker nib drawing earth -->
+  <g class="nib">
+    <g filter="url(#rough)">
+      <rect x="-9" y="-36" width="18" height="22" rx="4" fill="#2463EB"/>
+      <path d="M -8 -14 L 0 0 L 8 -14 Z" fill="#202124"/>
+    </g>
+    <animateMotion dur="1.25s" begin="0.1s" fill="freeze" rotate="auto" path="M 395 193 A 142 142 0 1 1 394.9 193"/>
+  </g>
+
+  <!-- SUN -->
+  <g filter="url(#rough)">
+    <circle cx="885" cy="165" r="52" fill="#F6C453" opacity="0" class="fade" style="--delay:2.45s"/>
+    <circle cx="885" cy="165" r="52" pathLength="1" class="draw" style="--delay:2.1s;--dur:.6s" stroke="#202124" stroke-width="6.5"/>
+    <g class="rays" stroke="#E44B45" stroke-width="6.5" stroke-linecap="round" fill="none">
+      <path pathLength="1" class="draw" style="--delay:2.55s;--dur:.65s" d="M 885 92 L 885 76 M 931 108 L 943 95 M 958 165 L 975 165 M 943 222 L 956 235 M 885 238 L 885 255 M 827 222 L 814 235 M 812 165 L 795 165 M 827 108 L 814 95"/>
+    </g>
+  </g>
+
+  <!-- HEAT WAVES between earth and thermometer -->
+  <g class="heat" filter="url(#rough)" stroke-linecap="round" fill="none">
+    <path pathLength="1" class="draw" style="--delay:2.8s;--dur:.55s" d="M 600 300 q 20 -20 40 0 t 40 0 t 40 0 t 40 0" stroke="#E44B45" stroke-width="6.5"/>
+    <path pathLength="1" class="draw" style="--delay:3.0s;--dur:.55s" d="M 620 360 q 20 -20 40 0 t 40 0 t 40 0 t 40 0" stroke="#E44B45" stroke-width="6.5"/>
+    <path pathLength="1" class="draw" style="--delay:3.2s;--dur:.55s" d="M 600 420 q 20 -20 40 0 t 40 0 t 40 0 t 40 0" stroke="#2463EB" stroke-width="6"/>
+  </g>
+
+  <!-- THERMOMETER -->
+  <g transform="translate(24,-52)" filter="url(#rough)">
+    <path d="M 1000 316 Q 1000 300 1018 300 Q 1036 300 1036 316 L 1036 592 L 1000 592 Z" fill="#FAF9F6"/>
+    <circle cx="1018" cy="598" r="38" fill="#FAF9F6"/>
+    <g class="mercury">
+      <rect x="1009" y="336" width="18" height="260" rx="9" fill="#E44B45"/>
+      <circle cx="1018" cy="598" r="23" fill="#E44B45"/>
+    </g>
+    <path pathLength="1" class="draw" style="--delay:2.5s;--dur:.75s" d="M 1000 316 Q 1000 300 1018 300 Q 1036 300 1036 316 L 1036 590" stroke="#202124" stroke-width="7" fill="none"/>
+    <path pathLength="1" class="draw" style="--delay:2.6s;--dur:.7s" d="M 1021 590 L 1000 590" stroke="#202124" stroke-width="7" fill="none"/>
+    <circle pathLength="1" class="draw" style="--delay:2.7s;--dur:.75s" cx="1018" cy="598" r="38" stroke="#202124" stroke-width="7" fill="none"/>
+    <!-- scale ticks -->
+    <g stroke="#202124" stroke-width="5" stroke-linecap="round" fill="none">
+      <path pathLength="1" class="draw" style="--delay:3.15s;--dur:.35s" d="M 1052 330 L 1072 330 M 1052 378 L 1066 378 M 1052 426 L 1072 426 M 1052 474 L 1066 474 M 1052 522 L 1072 522"/>
+    </g>
+    <!-- rising arrow -->
+    <g stroke="#E44B45" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path pathLength="1" class="draw" style="--delay:4.3s;--dur:.6s" d="M 1132 548 Q 1128 440 1132 336"/>
+      <path pathLength="1" class="draw" style="--delay:4.75s;--dur:.35s" d="M 1106 366 L 1132 330 L 1158 366"/>
+    </g>
+  </g>
+
+  <!-- LABEL -->
+  <g mask="url(#textMask)">
+    <text x="640" y="668" text-anchor="middle" font-family="'Noto Sans Tamil','Nirmala UI',Latha,Arial,sans-serif" font-size="62" font-weight="700" fill="#202124">புவி வெப்பமடைதல்</text>
+  </g>
+  <g filter="url(#rough)">
+    <path pathLength="1" class="draw" style="--delay:6.35s;--dur:.65s" d="M 356 700 Q 640 692 924 700" stroke="#E44B45" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
