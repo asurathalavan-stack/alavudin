@@ -35,15 +35,18 @@ const BUILTIN_STYLES = [
     promptFragment: '3D animation render, cinematic lighting, soft global illumination, shallow depth of field, high polish',
   },
   {
-    id: 'whiteboard',
-    name: 'Whiteboard Animation',
+    id: 'whtb',
+    code: 'WHTB',
+    name: 'Whiteboard (Inkplainer)',
     category: '2D Animation',
     engine: 'canvas',
     mode: 'whiteboard',
-    description: 'Marker strokes drawn live on a whiteboard with hand-lettered captions.',
+    tool: '/whiteboard',
+    inspiredBy: 'Inkplainer-OS (Apache 2.0)',
+    description: 'Inkplainer open-source whiteboard studio: layers, text, slicer, smooth hand movement, and 720p-1440p MP4/WebM export.',
     aspects: ['16:9', '9:16', '1:1'],
-    palette: { paper: '#fbfaf6', ink: '#1d2433', accent: '#e63946', glow: '#2a9d8f' },
-    promptFragment: 'whiteboard explainer style, hand drawn black marker lines on white board, simple doodle icons',
+    palette: { paper: '#fbfaf6', ink: '#1d2433', accent: '#dc2626', glow: '#16a34a' },
+    promptFragment: 'whiteboard explainer style, hand drawn black marker lines on white board, simple doodle icons, marker hand animation',
   },
   {
     id: '2d-animation',
@@ -241,12 +244,18 @@ export function allStyles() {
   return [...STYLES, ...customStyles()];
 }
 
+// Older projects saved the previous built-in whiteboard style as "whiteboard".
+const LEGACY_STYLE_ALIASES = { whiteboard: 'whtb' };
+const resolveStyleId = (id) => LEGACY_STYLE_ALIASES[String(id || '')] || String(id || '');
+
 export function getStyle(id) {
-  return allStyles().find((s) => s.id === id) || STYLE_MAP.get('arabian-night');
+  const key = resolveStyleId(id);
+  return allStyles().find((s) => s.id === key) || STYLE_MAP.get('arabian-night');
 }
 
 export function styleExists(id) {
-  return allStyles().some((s) => s.id === id);
+  const key = resolveStyleId(id);
+  return allStyles().some((s) => s.id === key);
 }
 
 const HEX_RE = /^#[0-9a-fA-F]{6}$/;
@@ -312,6 +321,7 @@ export function publicStyles() {
     const vt = VIDEO_TYPE_MAP.get(videoType);
     return {
       id: s.id,
+      code: s.code || null,
       name: s.name,
       category: s.category,
       description: s.description,
@@ -319,6 +329,7 @@ export function publicStyles() {
       engine: s.engine || 'ai-art',
       mode: s.mode || null,
       variant: s.variant || null,
+      tool: s.tool || null,
       inspiredBy: s.inspiredBy || null,
       palette: s.palette,
       lemo: Boolean(s.lemo),

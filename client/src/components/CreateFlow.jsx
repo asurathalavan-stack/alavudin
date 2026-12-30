@@ -68,7 +68,7 @@ export default function CreateFlow({ styles = [], videoTypes = [], duration = 60
       toast('Pick a video type or write a prompt first.', 'info');
       return;
     }
-    const chosenStyle = selectedStyleId || subStyles[0]?.id || (selectedType === 'whiteboard' ? 'whiteboard' : 'three-d');
+    const chosenStyle = selectedStyleId || subStyles[0]?.id || (selectedType === 'whiteboard' ? 'whtb' : 'three-d');
     if (selectedType === 'whiteboard' && !idea) {
       navigate('/whiteboard');
       return;
@@ -113,7 +113,7 @@ export default function CreateFlow({ styles = [], videoTypes = [], duration = 60
           <div className="row tight">
             {selectedType === 'whiteboard' && (
               <button type="button" className="btn btn-sm" onClick={() => navigate('/whiteboard')}>
-                ✏️ Open Whiteboard Animator
+                ✏️ Open Inkplainer Whiteboard
               </button>
             )}
             <button type="button" className="btn btn-sm" onClick={() => { setSelectedType(null); setSelectedStyleId(''); }}>

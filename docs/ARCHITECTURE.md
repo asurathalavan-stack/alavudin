@@ -38,7 +38,7 @@ alavudin/
 │  └─ canvas-helpers.js    shared drawing primitives (characters, lettering, legacy shape helpers)
 ├─ client/                 React 18 + Vite SPA (no CSS framework)
 │  ├─ public/images/hero-reference.jpg   the user-supplied artwork (global fixed background + hero/reference showcase)
-│  ├─ public/whiteboard-animator.html     standalone SVG whiteboard explainer tool (/whiteboard)
+│  ├─ public/whiteboard/                 vendored Inkplainer-OS whiteboard studio (/whiteboard/index.html)
 │  └─ src/
 │     ├─ components/CreateFlow.jsx   video-type carousel → sub-style picker → prompt/URL composer
 │     ├─ pages/            Home, Themes, StylesPage, WhiteboardPage, ChatPage, StudioPage, AdminPage
@@ -193,8 +193,9 @@ values are normalized to a safe theme motif (`spark`).
   a single **Start Video** action that creates the project and opens the Studio. Whiteboard
   with no prompt routes to `/whiteboard`.
 - **Whiteboard studio**: `client/src/pages/WhiteboardPage.jsx` embeds
-  `client/public/whiteboard-animator.html` (stroke-dashoffset SVG reveal, marker cursor,
-  6 layouts, English/Tamil voiceover, 16:9 record view).
+  `client/public/whiteboard/index.html` (vendored Inkplainer-OS, Apache 2.0) in an isolated
+  iframe; style `whtb` / `WHTB` is registered with a `/whiteboard` tool link. Fonts and
+  `mp4-muxer` are vendored locally; CSP/offline notes are in `docs/INKPLAINER_WHITEBOARD.md`.
 - **Global artwork**: `client/src/styles.css` sets `hero-reference.jpg` as a fixed
   full-viewport background on `body` with mode-aware scrims (navy overlay in dark mode, warm
   paper overlay in `[data-mode='light']`), so the supplied genie artwork sits behind every

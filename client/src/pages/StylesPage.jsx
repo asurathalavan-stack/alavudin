@@ -245,7 +245,10 @@ export default function StylesPage() {
                       {s.name}
                       {s.cn ? <span className="small muted" style={{ fontWeight: 400, marginLeft: 6 }}>{s.cn}</span> : null}
                     </h3>
-                    <span className={`badge ${s.lemo ? 'blue' : s.custom ? 'green' : 'gray'}`}>{s.category}</span>
+                    <span className="row tight" style={{ gap: 4 }}>
+                      {s.code ? <span className="badge blue">{s.code}</span> : null}
+                      <span className={`badge ${s.lemo ? 'blue' : s.custom ? 'green' : 'gray'}`}>{s.category}</span>
+                    </span>
                   </div>
                   <div className="desc">{s.description}</div>
                   {s.uses?.length ? (
@@ -260,7 +263,7 @@ export default function StylesPage() {
                   ) : null}
                   <div className="row tight" style={{ justifyContent: 'space-between' }}>
                     <span className="badge blue">
-                      {s.engine === 'webgl' ? 'WebGL 3D engine' : s.engine === 'hyperframes' ? `HyperFrames · ${s.inspiredBy || s.variant}` : `Canvas 2D · ${s.mode || 'default'}`}
+                      {s.tool ? 'Inkplainer Whiteboard Studio' : s.engine === 'webgl' ? 'WebGL 3D engine' : s.engine === 'hyperframes' ? `HyperFrames · ${s.inspiredBy || s.variant}` : `Canvas 2D · ${s.mode || 'default'}`}
                     </span>
                     <span className="swatches" title="Palette">
                       <i style={{ background: s.palette?.accent }} />
@@ -273,6 +276,11 @@ export default function StylesPage() {
                     <button className="btn btn-primary btn-sm grow" disabled={busy === s.id} onClick={() => useStyle(s)}>
                       {busy === s.id ? <span className="spinner" /> : '✨'} Use this style
                     </button>
+                    {s.tool ? (
+                      <button className="btn btn-sm" onClick={() => navigate(s.tool)} title="Open the Inkplainer whiteboard tool">
+                        ✏️ Open tool
+                      </button>
+                    ) : null}
                     <button className="btn btn-sm" onClick={() => openClone(s)} title="Clone this style with your own name and palette">
                       🎨 Make it yours
                     </button>

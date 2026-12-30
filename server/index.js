@@ -917,14 +917,15 @@ app.get('/api/projects/:id/preflight', wrap(async (req, res) => {
 // ------------------------------------------------------------------ static client
 const DIST = path.join(ROOT, 'client', 'dist');
 if (fs.existsSync(DIST)) {
-  // Standalone self-contained Whiteboard Animator needs inline script inside its own iframe.
-  app.get('/whiteboard-animator.html', (req, res) => {
+  // Inkplainer whiteboard studio (vendor files under client/public/whiteboard)
+  // uses inline scripts and is embedded same-origin from the /whiteboard page.
+  app.get('/whiteboard/index.html', (req, res) => {
     res.setHeader(
       'Content-Security-Policy',
-      "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; object-src 'none'",
+      "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' blob: data:; worker-src 'self' blob:; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'",
     );
     res.setHeader('X-Frame-Options', 'SAMEORIGIN');
-    res.sendFile(path.join(DIST, 'whiteboard-animator.html'));
+    res.sendFile(path.join(DIST, 'whiteboard', 'index.html'));
   });
   app.use(express.static(DIST, { index: false, maxAge: '1h' }));
   app.get('*', (req, res, next) => {

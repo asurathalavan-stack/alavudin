@@ -161,7 +161,7 @@ export default function Home() {
                 <span className="eyebrow">⚡ Zero Credits · Zero Watermark · Offline Ready</span>
                 <h2 style={{ fontSize: 'clamp(24px, 3.1vw, 38px)', marginBottom: 8 }}>100% Code-Rendered Video Studio</h2>
                 <p className="muted" style={{ maxWidth: 680, margin: 0 }}>
-                  Create crisp, stylized &amp; cinematic videos directly on your laptop using <b>HyperFrames</b>, <b>Lemo Opus (99 styles)</b>, <b>Three.js WebGL</b>, <b>OpenToonz Cel</b>, <b>Pencil2D Sketch</b>, and our <b>Whiteboard Animator</b> — rendered locally via Chromium + FFmpeg.
+                  Create crisp, stylized &amp; cinematic videos directly on your laptop using <b>HyperFrames</b>, <b>Lemo Opus (99 styles)</b>, <b>Three.js WebGL</b>, <b>OpenToonz Cel</b>, <b>Pencil2D Sketch</b>, and our <b>Inkplainer Whiteboard</b> — rendered locally via Chromium + FFmpeg.
                 </p>
               </div>
               <div className="code-studio-pills">
@@ -197,7 +197,7 @@ export default function Home() {
                 <b style={{ color: 'var(--ink)' }}>Honest Note:</b> Code engines excel at stylized, 2D/3D, motion graphics &amp; explainer videos even on integrated graphics (e.g. Intel N95). Photorealistic live-action footage requires an optional cloud AI image/video API.
               </div>
               <div className="row tight">
-                <Link to="/whiteboard" className="btn btn-sm">✏️ Whiteboard Animator</Link>
+                <Link to="/whiteboard" className="btn btn-sm">✏️ Inkplainer Whiteboard</Link>
                 <Link to="/styles" className="btn btn-primary btn-sm">Explore All {sys?.styles || 116} Styles →</Link>
               </div>
             </div>
@@ -263,7 +263,7 @@ export default function Home() {
           </div>
           <div className="grid three">
             {[
-              ['/images/whiteboard-thumbnail-ai.jpg', 'Whiteboard Animator Thumbnail'],
+              ['/images/whiteboard-thumbnail-ai.jpg', 'Inkplainer Whiteboard Thumbnail'],
               ['/images/doomsday-2-poster.jpg', 'Doomsday 2 — Cinematic Poster'],
               ['/images/king-of-earth-poster-ai.jpg', 'King of Earth — Key Art'],
             ].map(([src, label]) => (

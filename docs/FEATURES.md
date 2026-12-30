@@ -65,13 +65,18 @@
 - Style selection also informs AI script generation via each style's family, uses and
   sample-film metadata.
 
-## Whiteboard (`/whiteboard`)
-- Standalone interactive **Whiteboard Animator** embedded from
-  `client/public/whiteboard-animator.html` (also opens in its own tab): SVG
-  `stroke-dashoffset` hand-drawn reveal, dry-erase marker cursor tracking the active path and
-  text baseline, off-white dot-grid board, 6 layouts, English/Tamil voiceover and a 16:9
-  record view (press `H` inside for OBS). Based on the two Whiteboard Explainer composition
-  references in `docs/REA_REFERENCE_STUDY.md`.
+## Whiteboard (`/whiteboard`, style `whtb` / `WHTB`)
+- Open-source **Inkplainer-OS** whiteboard animation maker (Apache 2.0) vendored under
+  `client/public/whiteboard/` and embedded in an isolated iframe (also opens fullscreen at
+  `/whiteboard/index.html`): multiple drawing/animation styles, layers, text layers, slicer,
+  Animation/Drawing tabs, Smooth hand movement toggle, auto-saved projects via IndexedDB,
+  and 720p–1440p MP4/WebM export + PNG final frame.
+- Registered as style **Whiteboard (Inkplainer)** with code `WHTB` alongside the untouched
+  99-style Lemo library (116 styles total: 17 built-in + 99 Lemo). Legacy projects using
+  style id `whiteboard` are aliased to `whtb`.
+- Google Fonts and `mp4-muxer` are vendored locally (`fonts.css`, `fonts/`, `mp4-muxer.mjs`);
+  CSP overrides live in `server/index.js` and details are in `docs/INKPLAINER_WHITEBOARD.md`.
+  Video export needs a secure context (`localhost` / `127.0.0.1` or HTTPS) because of WebCodecs.
 
 ## AI Chat (`/chat`)
 - Streaming chat (SSE) with the active provider; multiple conversations saved on the server,

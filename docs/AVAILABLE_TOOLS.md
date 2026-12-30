@@ -52,7 +52,7 @@ New endpoints: `/api/design`, `/api/security/status`, `/api/integrations`, `/api
 `/api/projects/:id/preflight`.
 Reference-study additions (2026-12-25): `/api/video-types`; `/api/styles` now enriches each
 style with `videoType`, `videoTypeLabel`, `subject`, `preview` and includes `videoTypes`.
-`/whiteboard` is an in-app page embedding `client/public/whiteboard-animator.html`.
+`/whiteboard` is an in-app page embedding the vendored Inkplainer-OS studio at `client/public/whiteboard/index.html`; style `whtb` (`WHTB`) links to it via `/api/styles` (`tool: '/whiteboard'`). See `docs/INKPLAINER_WHITEBOARD.md` for CSP/offline notes.
 
 ## Checks
 Run `npm run check` to re-probe every tool and validate the project layout (reports
